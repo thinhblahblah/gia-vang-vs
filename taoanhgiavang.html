@@ -13,6 +13,15 @@
     .status { font-size: 13px; color: #c7c7d1; background: #202028; padding: 10px 12px; border-radius: 8px; white-space: pre-wrap; }
     canvas { width: 100%; height: auto; border-radius: 12px; background: #222; display: block; }
     label { font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
+    input[type="password"] {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #555;
+  background: #2b2b34;
+  color: white;
+}
   </style>
 </head>
 <body>
@@ -21,6 +30,18 @@
       <button id="btnReload" type="button">Tải lại từ Sheet</button>
       <button id="btnDownload" type="button">Tải ảnh PNG</button>
     </div>
+    <div class="row">
+  <input
+    id="postSecret"
+    type="password"
+    placeholder="Mã xác nhận đăng bài"
+    autocomplete="off"
+  />
+
+  <button id="btnPostFacebook" type="button">
+    ĐĂNG ẢNH LÊN FACEBOOK
+  </button>
+</div>
     <label><input id="chkDebug" type="checkbox" /> Hiện khung căn tọa độ (tắt khi đăng thật)</label>
     <div id="status" class="status">Đang khởi tạo...</div>
     <canvas id="cvs" width="1080" height="1080"></canvas>
@@ -171,6 +192,78 @@ document.getElementById("btnDownload").addEventListener("click", () => {
   a.download = `gia-vang-van-sang-${(latestData.date || "moi").replace(/\./g, "-")}.png`;
   a.href = cvs.toDataURL("image/png");
   a.click();
+});
+
+document.getElementById("btnPostFacebook").addEventListener("click", async () => {
+  const btn = document.getElementById("btnPostFacebook");
+  const secret = document.getElementById("postSecret").value.trim();
+
+  if (!secret) {
+    alert("Vui lòng nhập mã xác nhận đăng bài!");
+    return;
+  }
+
+  if (!confirm("Sếp xác nhận đăng bảng giá này lên Facebook Văn Sang?")) {
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = "ĐANG ĐĂNG...";
+
+  try {
+    // Đọc lại giá mới nhất từ Google Sheets
+    await loadSheet();
+
+    if (
+      !latestData.date ||
+      !latestData.g24[0] ||
+      !latestData.g24[1] ||
+      !latestData.n24[0] ||
+      !latestData.n24[1]
+    ) {
+      throw new Error("Dữ liệu giá vàng chưa đầy đủ. Chưa đăng bài.");
+    }
+
+    // Xuất ảnh trực tiếp từ Canvas
+    const image = cvs.toDataURL("image/jpeg", 0.94);
+
+    const caption =
+      `BẢNG GIÁ VÀNG VĂN SANG\n` +
+      `Cập nhật: ${latestData.date}\n` +
+      `Vàng 24K: Mua ${latestData.g24[0]} - Bán ${latestData.g24[1]}\n` +
+      `Nhẫn ép vỉ 24K: Mua ${latestData.n24[0]} - Bán ${latestData.n24[1]}\n` +
+      `ĐVT: 1000 VNĐ\n` +
+      `Vàng Bạc Văn Sang - Trân trọng niềm tin của bạn!`;
+
+    const response = await fetch("/api/post-facebook", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-post-secret": secret
+      },
+      body: JSON.stringify({ image, caption })
+    });
+
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error(result.error || "Đăng Facebook thất bại");
+    }
+
+    statusEl.textContent =
+      "ĐĂNG FACEBOOK THÀNH CÔNG!\n" +
+      "Facebook Photo ID: " + result.photo_id;
+
+    alert("Đã đăng ảnh bảng giá lên Facebook Văn Sang!");
+
+  } catch (error) {
+    statusEl.textContent = "LỖI ĐĂNG FACEBOOK:\n" + error.message;
+    alert(error.message);
+
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "ĐĂNG ẢNH LÊN FACEBOOK";
+  }
 });
 
 bgImg.onload = loadSheet;
