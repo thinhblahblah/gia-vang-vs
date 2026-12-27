@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tạo ảnh giá vàng - Văn Sang</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #16161a; color: #f4f4f6; margin: 0; padding: 16px; }
+    .wrap { max-width: 680px; margin: 0 auto; display: grid; gap: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; }
+    button { flex: 1; min-width: 140px; padding: 12px 14px; border: 0; border-radius: 10px; font-weight: 600; cursor: pointer; background: #d4a843; color: #1b1204; }
+    button.sec { background: #2b2b34; color: #fff; }
+    .status { font-size: 13px; color: #c7c7d1; background: #202028; padding: 10px 12px; border-radius: 8px; white-space: pre-wrap; }
+    canvas { width: 100%; height: auto; border-radius: 12px; background: #222; display: block; }
+    label { font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="row">
+      <button id="btnReload" type="button">Tải lại từ Sheet</button>
+      <button id="btnDownload" type="button">Tải ảnh PNG</button>
+    </div>
+    <label><input id="chkDebug" type="checkbox" /> Hiện khung căn tọa độ (tắt khi đăng thật)</label>
+    <div id="status" class="status">Đang khởi tạo...</div>
+    <canvas id="cvs" width="1080" height="1080"></canvas>
+  </div>
+
+<script>
+const SHEET_ID = "1DPWlzT9smgAq1h0f20wd3oAI2WmcA2xjCFBWlGpsDCM";
+const GID = "0";
+const BG_SRC = "./assets/nen_bang_gia.png"; // Đổi đúng đường dẫn ảnh nền trong repo của bạn
+
+// Chỉnh X, Y, w, h, size theo ảnh nền thực tế (hệ quy chiếu 1080x1080)
+const BOXES = {
+  date:     { x: 655, y: 318, w: 310, h: 56, size: 32, align: "center" },
+  g24_buy:  { x: 545, y: 545, w: 235, h: 170, size: 46, align: "center" },
+  g24_sell: { x: 805, y: 545, w: 235, h: 170, size: 46, align: "center" },
+  n24_buy:  { x: 545, y: 765, w: 235, h: 170, size: 46, align: "center" },
+  n24_sell: { x: 805, y: 765, w: 235, h: 170, size: 46, align: "center" }
+};
+
+const statusEl = document.getElementById("status");
+const cvs = document.getElementById("cvs");
+const ctx = cvs.getContext("2d");
+const chkDebug = document.getElementById("chkDebug");
+
+let bgImg = new Image();
+bgImg.crossOrigin = "anonymous";
+let latestData = { date: "", g24: ["", ""], n24: ["", ""], warnings: [] };
+
+function parseCSV(text) {
+  const rows = [];
+  let row = [], cur = "", inQuotes = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i], next = text[i + 1];
+    if (ch === '"' && inQuotes && next === '"') { cur += '"'; i++; }
+    else if (ch === '"') { inQuotes = !inQuotes; }
+    else if (ch === "," && !inQuotes) { row.push(cur.trim()); cur = ""; }
+    else if ((ch === "\n" || ch === "\r") && !inQuotes) {
+      if (ch === "\r" && next === "\n") i++;
+      row.push(cur.trim());
+      if (row.some(Boolean)) rows.push(row);
+      row = []; cur = "";
+    } else { cur += ch; }
+  }
+  if (cur.length || row.length) { row.push(cur.trim()); rows.push(row); }
+  return rows;
+}
+
+function formatDateOnly(raw) {
+  const m = String(raw || "").match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
+  if (!m) return "";
+  return `${m[1].padStart(2, "0")}.${m[2].padStart(2, "0")}.${m[3]}`;
+}
+
+function cleanPrice(raw) {
+  const s = String(raw || "").trim();
+  if (!s || /^#/.test(s) || /^value$/i.test(s)) return { val: "", err: s || "trống" };
+  return { val: s, err: "" };
+}
+
+function extractPrices(rows) {
+  let date = "";
+  let g24 = ["", ""], n24 = ["", ""];
+  const warnings = [];
+
+  for (const r of rows) {
+    const colA = (r[0] || "").toLowerCase();
+    if (!date) {
+      const d = formatDateOnly(r[0]);
+      if (d) date = d;
+    }
+    if (colA.includes("nhẫn ép vỉ") && colA.includes("24k")) {
+      const buy = cleanPrice(r[1]), sell = cleanPrice(r[2]);
+      n24 = [buy.val, sell.val];
+      if (buy.err || sell.err) warnings.push(`Nhẫn 24K: mua=${buy.err || "OK"}, bán=${sell.err || "OK"}`);
+    } else if (colA === "vàng 24k" || colA.includes("24k") && !colA.includes("10k") && !colA.includes("23k")) {
+      const buy = cleanPrice(r[1]), sell = cleanPrice(r[2]);
+      g24 = [buy.val, sell.val];
+      if (buy.err || sell.err) warnings.push(`Vàng 24K: mua=${buy.err || "OK"}, bán=${sell.err || "OK"}`);
+    }
+    // Bỏ qua VÀNG 23K và Vàng 10K theo yêu cầu
+  }
+  return { date, g24, n24, warnings };
+}
+
+function drawCenteredInBox(text, box, color) {
+  if (text) {
+    ctx.save();
+    ctx.fillStyle = color;
+    ctx.font = `700 ${box.size}px system-ui, -apple-system, Arial, sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, box.x + box.w / 2, box.y + box.h / 2, box.w - 16);
+    ctx.restore();
+  }
+  if (chkDebug.checked) {
+    ctx.save();
+    ctx.strokeStyle = "#00f0ff";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(box.x, box.y, box.w, box.h);
+    ctx.fillStyle = "#00f0ff";
+    ctx.font = "600 20px monospace";
+    ctx.fillText(`${box.x},${box.y}`, box.x + 6, box.y + 24);
+    ctx.restore();
+  }
+}
+
+function render() {
+  cvs.width = bgImg.naturalWidth || 1080;
+  cvs.height = bgImg.naturalHeight || 1080;
+  ctx.clearRect(0, 0, cvs.width, cvs.height);
+  if (bgImg.complete && bgImg.naturalWidth) {
+    ctx.drawImage(bgImg, 0, 0, cvs.width, cvs.height);
+  }
+  drawCenteredInBox(latestData.date, BOXES.date, "#ffe699");
+  drawCenteredInBox(latestData.g24[0], BOXES.g24_buy, "#ffffff");
+  drawCenteredInBox(latestData.g24[1], BOXES.g24_sell, "#ffffff");
+  drawCenteredInBox(latestData.n24[0], BOXES.n24_buy, "#ffffff");
+  drawCenteredInBox(latestData.n24[1], BOXES.n24_sell, "#ffffff");
+}
+
+async function loadSheet() {
+  statusEl.textContent = "Đang đọc Google Sheet...";
+  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&gid=${GID}&t=${Date.now()}`;
+  try {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const csv = await res.text();
+    latestData = extractPrices(parseCSV(csv));
+    render();
+    const warnText = latestData.warnings.length
+      ? "\nCảnh báo Sheet: " + latestData.warnings.join(" | ")
+      : "\nDữ liệu sạch, sẵn sàng tải ảnh.";
+    statusEl.textContent =
+      `Ngày: ${latestData.date || "(không có)"}\n` +
+      `VÀNG 24K: ${latestData.g24[0] || "-"} / ${latestData.g24[1] || "-"}\n` +
+      `Nhẫn ép vỉ 24K: ${latestData.n24[0] || "-"} / ${latestData.n24[1] || "-"}` +
+      warnText;
+  } catch (err) {
+    render();
+    statusEl.textContent = `Không đọc được Sheet (${err.message}). Kiểm tra quyền chia sẻ Sheet hoặc CORS.`;
+  }
+}
+
+document.getElementById("btnReload").addEventListener("click", loadSheet);
+chkDebug.addEventListener("change", render);
+document.getElementById("btnDownload").addEventListener("click", () => {
+  const a = document.createElement("a");
+  a.download = `gia-vang-van-sang-${(latestData.date || "moi").replace(/\./g, "-")}.png`;
+  a.href = cvs.toDataURL("image/png");
+  a.click();
+});
+
+bgImg.onload = loadSheet;
+bgImg.onerror = () => {
+  statusEl.textContent = "Không tải được ảnh nền BG_SRC. Kiểm tra lại đường dẫn trong repo.";
+  loadSheet();
+};
+bgImg.src = BG_SRC;
+</script>
+</body>
+</html>
