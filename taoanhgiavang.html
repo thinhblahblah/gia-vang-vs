@@ -33,11 +33,11 @@ const BG_SRC = "./anh/nenbanggiavangvansang.png"; // Đổi đúng đường d�
 
 // Chỉnh X, Y, w, h, size theo ảnh nền thực tế (hệ quy chiếu 1080x1080)
 const BOXES = {
-  date:     { x: 745, y: 274, w: 205, h: 56,  size: 34, align: "center" },
-  g24_buy:  { x: 583, y: 454, w: 170, h: 185, size: 42, align: "center" },
-  g24_sell: { x: 786, y: 454, w: 170, h: 185, size: 42, align: "center" },
-  n24_buy:  { x: 583, y: 682, w: 170, h: 185, size: 42, align: "center" },
-  n24_sell: { x: 786, y: 682, w: 170, h: 185, size: 42, align: "center" }
+  date:     { x: 742, y: 278, w: 205, h: 56,  size: 34, align: "left" },
+  g24_buy:  { x: 588, y: 454, w: 170, h: 185, size: 42, align: "center" },
+  g24_sell: { x: 790, y: 454, w: 170, h: 185, size: 42, align: "center" },
+  n24_buy:  { x: 588, y: 682, w: 170, h: 185, size: 42, align: "center" },
+  n24_sell: { x: 790, y: 682, w: 170, h: 185, size: 42, align: "center" }
 };
 
 const statusEl = document.getElementById("status");
@@ -134,7 +134,7 @@ function render() {
   if (bgImg.complete && bgImg.naturalWidth) {
     ctx.drawImage(bgImg, 0, 0, cvs.width, cvs.height);
   }
-  drawCenteredInBox(latestData.date, BOXES.date, "#ffe699");
+  drawCenteredInBox(latestData.date, BOXES.date, "#ffffff");
   drawCenteredInBox(latestData.g24[0], BOXES.g24_buy, "#ffffff");
   drawCenteredInBox(latestData.g24[1], BOXES.g24_sell, "#ffffff");
   drawCenteredInBox(latestData.n24[0], BOXES.n24_buy, "#ffffff");
