@@ -91,12 +91,14 @@ export default async function handler(req, res) {
     const postResult = await postResponse.json();
 
     if (!postResponse.ok || postResult.error || !postResult.id) {
-      return res.status(502).json({
-        step: "publish_feed",
-        photo_id: uploadResult.id,
-        error: postResult.error?.message || "Không tạo được bài viết"
-      });
-    }
+  return res.status(502).json({
+    step: "publish_feed",
+    photo_id: uploadResult.id,
+    message_sent: caption || null,
+    photo_uploaded: true,
+    facebook_error: postResult
+  });
+}
 
     return res.status(200).json({
       success: true,
