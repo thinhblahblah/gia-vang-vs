@@ -22,6 +22,62 @@
   background: #2b2b34;
   color: white;
 }
+    .caption-panel {
+  background: #202028;
+  border: 1px solid #454550;
+  border-radius: 12px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.caption-panel h3 {
+  margin: 0;
+  color: #e4bd65;
+  font-size: 16px;
+}
+
+.caption-panel select,
+.caption-panel textarea,
+.caption-panel input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 9px;
+  background: #2b2b34;
+  color: white;
+  font: inherit;
+}
+
+.caption-panel textarea {
+  resize: vertical;
+  line-height: 1.55;
+  min-height: 150px;
+}
+
+.caption-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.caption-actions button,
+.caption-panel button {
+  min-height: 42px;
+}
+
+.caption-note {
+  font-size: 12px;
+  color: #b9b9c5;
+  line-height: 1.5;
+}
+
+.caption-count {
+  font-size: 12px;
+  color: #e4bd65;
+}
   </style>
 </head>
 <body>
@@ -37,7 +93,58 @@
     placeholder="Mã xác nhận đăng bài"
     autocomplete="off"
   />
+  </div>
+<div class="caption-panel">
+  <h3>✍️ NỘI DUNG BÀI ĐĂNG page VĂN SANG</h3>
 
+  <label for="captionCategory">Chủ đề nội dung:</label>
+
+  <select id="captionCategory">
+    <option value="all">🎲 Ngẫu nhiên tất cả</option>
+    <option value="tiet-kiem">💰 Tiết kiệm, tích góp</option>
+    <option value="doi-thuong">🏡 Chuyện đời thường</option>
+    <option value="vui-ve">😁 Vui vẻ, dí dỏm</option>
+    <option value="gia-vang">💛 Bảng giá vàng</option>
+    <option value="tinh-cam">❤️ Tình cảm, khách hàng</option>
+  </select>
+
+  <textarea
+    id="captionText"
+    rows="7"
+    placeholder="Caption sẽ xuất hiện ở đây..."
+  ></textarea>
+
+  <div class="caption-count" id="captionCount">
+    Đang tải thư viện...
+  </div>
+
+  <div class="caption-actions">
+    <button id="btnNewCaption" type="button">
+      🔄 ĐỔI CAPTION
+    </button>
+
+    <button id="btnExportCaptions" type="button">
+      📥 XUẤT THƯ VIỆN
+    </button>
+  </div>
+
+  <label for="captionImport">
+    Thêm caption mới từ AI bên ngoài:
+  </label>
+
+  <input
+    type="file"
+    id="captionImport"
+    accept=".json,application/json"
+  >
+
+  <div class="caption-note">
+    Chọn file JSON do AI tạo để bổ sung nội dung.
+    Caption trùng sẽ tự động được bỏ qua.
+    Thư viện được lưu trên trình duyệt này.
+  </div>
+</div>
+    <div class="row">
   <button id="btnPostFacebook" type="button">
     ĐĂNG ẢNH LÊN FACEBOOK
   </button>
@@ -184,6 +291,332 @@ async function loadSheet() {
     statusEl.textContent = `Không đọc được Sheet (${err.message}). Kiểm tra quyền chia sẻ Sheet hoặc CORS.`;
   }
 }
+  // ======================================
+// THƯ VIỆN CAPTION VÀNG BẠC VĂN SANG
+// ======================================
+
+const captionText = document.getElementById("captionText");
+const captionCategory = document.getElementById("captionCategory");
+const btnNewCaption = document.getElementById("btnNewCaption");
+const btnExportCaptions = document.getElementById("btnExportCaptions");
+const captionImport = document.getElementById("captionImport");
+const captionCount = document.getElementById("captionCount");
+
+const CAPTION_LIBRARY_KEY = "van_sang_caption_library_v1";
+const CAPTION_USED_KEY = "van_sang_caption_used_v1";
+
+let captionLibrary = [];
+let usedCaptionIds = [];
+let pendingCaptionId = null;
+let lastShownCaptionId = null;
+
+// Đọc dữ liệu đã lưu trên trình duyệt
+function readLocalJSON(key, fallback) {
+  try {
+    const value = localStorage.getItem(key);
+    return value ? JSON.parse(value) : fallback;
+  } catch (error) {
+    return fallback;
+  }
+}
+
+// Lưu thư viện
+function saveCaptionLibrary() {
+  localStorage.setItem(
+    CAPTION_LIBRARY_KEY,
+    JSON.stringify({
+      version: 1,
+      captions: captionLibrary
+    })
+  );
+}
+
+// Lưu lịch sử caption đã đăng
+function saveUsedCaptions() {
+  localStorage.setItem(
+    CAPTION_USED_KEY,
+    JSON.stringify(usedCaptionIds)
+  );
+}
+
+// Chuẩn hóa nội dung để phát hiện trùng
+function normalizeCaption(text) {
+  return String(text || "")
+    .toLowerCase()
+    .normalize("NFC")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Gộp thư viện, loại bỏ nội dung trùng
+function mergeCaptionLibrary(newItems) {
+  let added = 0;
+  let duplicated = 0;
+
+  const existingIds = new Set(
+    captionLibrary.map(item => item.id)
+  );
+
+  const existingTexts = new Set(
+    captionLibrary.map(item =>
+      normalizeCaption(item.text)
+    )
+  );
+
+  for (const item of newItems) {
+    if (!item || !item.text) continue;
+
+    const text = String(item.text).trim();
+    const normalized = normalizeCaption(text);
+
+    if (!normalized) continue;
+
+    if (existingTexts.has(normalized)) {
+      duplicated++;
+      continue;
+    }
+
+    let id = String(item.id || "").trim();
+
+    if (!id || existingIds.has(id)) {
+      id = "VS" + Date.now() + "_" + added;
+    }
+
+    const allowedCategories = [
+      "tiet-kiem",
+      "doi-thuong",
+      "vui-ve",
+      "gia-vang",
+      "tinh-cam"
+    ];
+
+    const category = allowedCategories.includes(item.category)
+      ? item.category
+      : "doi-thuong";
+
+    captionLibrary.push({
+      id,
+      category,
+      text
+    });
+
+    existingIds.add(id);
+    existingTexts.add(normalized);
+    added++;
+  }
+
+  saveCaptionLibrary();
+  updateCaptionCount();
+
+  return { added, duplicated };
+}
+
+// Tải thư viện từ captions.json và kết hợp với dữ liệu đã nhập
+async function initCaptionLibrary() {
+  const localData = readLocalJSON(
+    CAPTION_LIBRARY_KEY,
+    null
+  );
+
+  const localCaptions = Array.isArray(localData?.captions)
+    ? localData.captions
+    : [];
+
+  try {
+    const response = await fetch(
+      "./captions.json?v=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("Không tải được captions.json");
+    }
+
+    const data = await response.json();
+    const remoteCaptions = Array.isArray(data.captions)
+      ? data.captions
+      : [];
+
+    captionLibrary = [];
+    mergeCaptionLibrary(remoteCaptions);
+    mergeCaptionLibrary(localCaptions);
+
+  } catch (error) {
+    // Nếu không tải được file online, vẫn dùng bản đã lưu
+    captionLibrary = localCaptions;
+
+    if (!captionLibrary.length) {
+      captionCount.textContent =
+        "Chưa tải được thư viện caption. Kiểm tra file captions.json.";
+      return;
+    }
+  }
+
+  usedCaptionIds = readLocalJSON(
+    CAPTION_USED_KEY,
+    []
+  );
+
+  if (!Array.isArray(usedCaptionIds)) {
+    usedCaptionIds = [];
+  }
+
+  updateCaptionCount();
+  generateNextCaption();
+}
+
+// Cập nhật số lượng caption
+function updateCaptionCount() {
+  const total = captionLibrary.length;
+  const used = captionLibrary.filter(item =>
+    usedCaptionIds.includes(item.id)
+  ).length;
+
+  captionCount.textContent =
+    `Thư viện: ${total} caption | Đã đăng: ${used} | Còn lại: ${total - used}`;
+}
+
+// Tạo caption tiếp theo
+function generateNextCaption() {
+  if (!captionLibrary.length) {
+    captionText.value = "";
+    captionCount.textContent = "Thư viện đang trống.";
+    return;
+  }
+
+  const category = captionCategory.value;
+
+  let candidates = captionLibrary.filter(item => {
+    const categoryMatches =
+      category === "all" || item.category === category;
+
+    const notUsed = !usedCaptionIds.includes(item.id);
+    const notLastShown = item.id !== lastShownCaptionId;
+
+    return categoryMatches && notUsed && notLastShown;
+  });
+
+  // Nếu chủ đề được chọn đã hết, chuyển sang các chủ đề khác
+  if (!candidates.length && category !== "all") {
+    candidates = captionLibrary.filter(item =>
+      !usedCaptionIds.includes(item.id) &&
+      item.id !== lastShownCaptionId
+    );
+
+    if (candidates.length) {
+      statusEl.textContent =
+        "Chủ đề đã chọn tạm hết câu mới. Đang lấy caption từ chủ đề khác.";
+    }
+  }
+
+  // Nếu toàn bộ thư viện đã dùng hết, bắt đầu vòng mới
+  if (!candidates.length) {
+    usedCaptionIds = [];
+    saveUsedCaptions();
+
+    candidates = captionLibrary.filter(item =>
+      item.id !== lastShownCaptionId
+    );
+
+    if (!candidates.length) {
+      candidates = captionLibrary;
+    }
+
+    statusEl.textContent =
+      "Đã dùng hết thư viện. Bắt đầu vòng sử dụng mới!";
+  }
+
+  const selected =
+    candidates[Math.floor(Math.random() * candidates.length)];
+
+  captionText.value = selected.text;
+  pendingCaptionId = selected.id;
+  lastShownCaptionId = selected.id;
+
+  updateCaptionCount();
+}
+
+// Chỉ đánh dấu đã dùng sau khi Facebook đăng thành công
+function markCaptionUsed() {
+  if (!pendingCaptionId) return;
+
+  if (!usedCaptionIds.includes(pendingCaptionId)) {
+    usedCaptionIds.push(pendingCaptionId);
+    saveUsedCaptions();
+  }
+
+  pendingCaptionId = null;
+  updateCaptionCount();
+}
+
+// Nhập thư viện JSON mới
+captionImport.addEventListener("change", async function () {
+  const file = captionImport.files[0];
+
+  if (!file) return;
+
+  try {
+    const content = await file.text();
+    const data = JSON.parse(content);
+
+    const newCaptions = Array.isArray(data)
+      ? data
+      : data.captions;
+
+    if (!Array.isArray(newCaptions)) {
+      throw new Error(
+        "File không đúng cấu trúc. Cần có danh sách captions."
+      );
+    }
+
+    const result = mergeCaptionLibrary(newCaptions);
+
+    alert(
+      `Đã nhập thành công!\n` +
+      `Caption mới: ${result.added}\n` +
+      `Caption trùng đã bỏ qua: ${result.duplicated}`
+    );
+
+    generateNextCaption();
+
+  } catch (error) {
+    alert("Không nhập được file: " + error.message);
+
+  } finally {
+    captionImport.value = "";
+  }
+});
+
+// Xuất toàn bộ thư viện để sao lưu
+btnExportCaptions.addEventListener("click", function () {
+  const data = {
+    version: 1,
+    captions: captionLibrary
+  };
+
+  const blob = new Blob(
+    [JSON.stringify(data, null, 2)],
+    { type: "application/json;charset=utf-8" }
+  );
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+
+  link.href = url;
+  link.download = "captions-van-sang.json";
+  link.click();
+
+  URL.revokeObjectURL(url);
+});
+
+// Đổi caption
+btnNewCaption.addEventListener("click", generateNextCaption);
+
+// Đổi chủ đề
+captionCategory.addEventListener("change", generateNextCaption);
+
+// Khởi động thư viện
+initCaptionLibrary();
 
 document.getElementById("btnReload").addEventListener("click", loadSheet);
 chkDebug.addEventListener("change", render);
@@ -227,13 +660,13 @@ document.getElementById("btnPostFacebook").addEventListener("click", async () =>
     // Xuất ảnh trực tiếp từ Canvas
     const image = cvs.toDataURL("image/jpeg", 0.94);
 
-    const caption =
-      `BẢNG GIÁ VÀNG VĂN SANG\n` +
-      `Cập nhật: ${latestData.date}\n` +
-      `Vàng 24K: Mua ${latestData.g24[0]} - Bán ${latestData.g24[1]}\n` +
-      `Nhẫn ép vỉ 24K: Mua ${latestData.n24[0]} - Bán ${latestData.n24[1]}\n` +
-      `ĐVT: 1000 VNĐ\n` +
-      `Vàng Bạc Văn Sang - Trân trọng niềm tin của bạn!`;
+    const caption = captionText.value.trim();
+
+    if (!caption) {
+      throw new Error(
+        "Caption đang trống. Hãy tạo nội dung trước khi đăng."
+      );
+    }
 
     const response = await fetch("/api/post-facebook", {
       method: "POST",
@@ -249,7 +682,7 @@ document.getElementById("btnPostFacebook").addEventListener("click", async () =>
     if (!response.ok || !result.success) {
       throw new Error(result.error || "Đăng Facebook thất bại");
     }
-
+markCaptionUsed();
     statusEl.textContent =
       "ĐĂNG FACEBOOK THÀNH CÔNG!\n" +
       "Facebook Photo ID: " + result.photo_id;
