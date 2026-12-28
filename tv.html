@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vàng Bạc Văn Sang - Bảng giá vàng hôm nay</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{background:#5c0914;color:#fff;font-family:"Be Vietnam Pro",system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.screen{display:flex;flex-direction:column;width:100vw;height:100vh}
+header{height:14vh;flex:none;position:relative;display:flex;align-items:center;justify-content:center;background:#3d040c;border-bottom:.5vh solid #f2c14e}
+h1{font-size:min(8vh,4.6vw);font-weight:800;color:#ffd45c;letter-spacing:.04em;white-space:nowrap}
+.clock{position:absolute;right:1.5vw;text-align:right;font-size:min(2.2vh,1.3vw)}
+.clock b{display:block;font-size:min(4.4vh,2.6vw);color:#ffd45c}
+h2{height:8vh;flex:none;line-height:8vh;text-align:center;font-size:min(4.8vh,3vw);color:#ffd45c;background:#8d0f1f}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,60fr) minmax(0,40fr)}
+.board{display:flex;flex-direction:column;min-height:0;border-right:.3vw solid #f2c14e}
+.row{display:grid;grid-template-columns:40% 30% 30%;align-items:center;text-align:center;border-bottom:1px solid #f2c14e;min-height:0;overflow:hidden}
+.row>div{height:100%;display:flex;align-items:center;justify-content:center;border-right:1px solid #f2c14e;padding:0 .5vw;line-height:1.2;white-space:nowrap}
+.row>div:last-child{border-right:0}
+.head{height:8vh;flex:none;background:#ffd45c;color:#6d0815;font-weight:800;font-size:min(3.4vh,2vw)}
+.head>div{border-color:#8d0f1f}
+#rows{flex:1;min-height:0;display:flex;flex-direction:column}
+#rows .row{flex:1 1 0;grid-template-rows:minmax(0,1fr)}
+#rows .row:nth-child(even){background:#6e0c19}
+#rows .name{white-space:pre-line;font-weight:700;color:#ffd45c}
+#rows .price{font-weight:800;transition:background-color 1.5s}
+#rows .row.hot{background:#0b4a31}
+#rows .row.hot .name,#rows .row.hot .price{color:#7dffb0}
+#rows .price.changed{background:#b8860b;transition:none}
+.msg{margin:auto;font-size:2.5vw;padding:2vw;text-align:center}
+.info{flex:none;height:6vh;display:flex;align-items:center;justify-content:space-between;gap:1vw;padding:0 1vw;background:#3d040c;font-size:min(2.2vh,1.25vw);white-space:nowrap}
+#status{font-weight:700}
+#status.ok{color:#6ee787}
+#status.bad{color:#ffb020}
+.chart{position:relative;min-width:0;min-height:0;background:#131013;display:flex;flex-direction:column}
+.chart-title{flex:none;height:8vh;line-height:8vh;text-align:center;font-weight:700;color:#ffd45c;font-size:min(2.8vh,1.7vw);border-bottom:1px solid #f2c14e}
+#tv{flex:1;min-height:0;position:relative;overflow:hidden}
+.note{flex:none;height:6vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 .5vw;font-size:min(1.7vh,1vw);color:#d8cfcf}
+footer{flex:none;height:7vh;overflow:hidden;white-space:nowrap;background:#3d040c;border-top:.4vh solid #f2c14e}
+footer span{display:inline-block;padding-left:100vw;line-height:6.6vh;font-size:min(3.2vh,2vw);font-weight:700;color:#ffd45c;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-100%)}}
+</style>
+</head>
+<body>
+<div class="screen">
+  <header>
+    <h1>VÀNG BẠC VĂN SANG</h1>
+    <div class="clock"><b id="time">--:--:--</b><span id="date"></span></div>
+  </header>
+  <h2>BẢNG GIÁ VÀNG HÔM NAY</h2>
+  <main>
+    <section class="board">
+      <div class="row head"><div>TÊN SẢN PHẨM</div><div>MUA VÀO</div><div>BÁN RA</div></div>
+      <div id="rows"><div class="msg">Đang tải giá vàng...</div></div>
+      <div class="info">
+        <span>Đơn vị: 1.000 VNĐ</span>
+        <span>Cập nhật giá: <b id="updated">--</b></span>
+        <span id="status">ĐANG KẾT NỐI</span>
+      </div>
+    </section>
+    <section class="chart">
+      <div class="chart-title">VÀNG THẾ GIỚI XAU/USD (1 phút)</div>
+      <div id="tv"></div>
+      <div class="note">
+        <span>Biểu đồ tham khảo từ <a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="color:#ffd45c">TradingView</a> (nguồn OANDA), có thể trễ so với thị trường.</span>
+      </div>
+    </section>
+  </main>
+  <footer><span>Vàng Bạc Văn Sang - Trân trọng niềm tin của bạn! Kính chúc quý khách một ngày an lành, phát tài.</span></footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var BASE = "https://docs.google.com/spreadsheets/d/1DPWlzT9smgAq1h0f20wd3oAI2WmcA2xjCFBWlGpsDCM";
+  var GID = "0";
+  var REFRESH_MS = 30000;
+  var DATE_RE = /\d{1,2}[\/.-]\d{1,2}[\/.-]\d{4}/;
+  var PRICE_RE = /^(\d+([.,]\d+)?|\d{1,3}(\.\d{3})+(,\d+)?|\d{1,3}(,\d{3})+)$/;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var lastSignature = "";
+  var oldPrices = {};
+  var loading = false;
+
+  // Đọc Sheet bằng thẻ script (JSONP): không bị CORS chặn, mở từ file trên máy cũng chạy
+  var seq = 0;
+  function query(extra) {
+    return new Promise(function (resolve, reject) {
+      var name = "vsSheet" + Date.now() + "_" + (++seq);
+      var script = document.createElement("script");
+      var timer = setTimeout(function () { done(new Error("Quá thời gian chờ Sheet")); }, 12000);
+      function done(err, rows) {
+        clearTimeout(timer);
+        script.remove();
+        window[name] = function () {};
+        if (err) reject(err); else resolve(rows);
+      }
+      window[name] = function (res) {
+        if (!res || res.status === "error" || !res.table) return done(new Error("Sheet trả về lỗi"));
+        done(null, res.table.rows.map(function (row) {
+          return row.c.map(function (c) {
+            if (!c || c.v === null) return "";
+            return String(c.f != null ? c.f : c.v);
+          });
+        }));
+      };
+      script.onerror = function () { done(new Error("Không tải được Sheet, kiểm tra quyền chia sẻ")); };
+      script.src = BASE + "/gviz/tq?tqx=out:json;responseHandler:" + name +
+        "&headers=0&gid=" + GID + extra + "&t=" + Date.now();
+      document.head.appendChild(script);
+    });
+  }
+
+  function loadRows() {
+    // Đọc ô thời gian A2 riêng để Google không làm mất do khác kiểu dữ liệu
+    return Promise.all([query("&range=A2:A2"), query("")]).then(function (r) {
+      return r[0].concat(r[1]);
+    });
+  }
+
+  function price(raw) {
+    var s = String(raw || "").trim();
+    return PRICE_RE.test(s) && /[1-9]/.test(s) ? s : "—";
+  }
+
+  function extract(rows) {
+    var updated = "", items = [];
+    rows.forEach(function (r) {
+      var name = String(r[0] || "").trim();
+      if (!name) return;
+      if (DATE_RE.test(name)) { if (!updated) updated = name; return; }
+      if (/^#|^tên|^loại|^sản phẩm|cập nhật|đơn vị/i.test(name) || /giá mua/i.test(r[1] || "")) return;
+      items.push({ name: name, buy: price(r[1]), sell: price(r[2]) });
+    });
+    var hasPrice = items.some(function (p) { return p.buy !== "—" || p.sell !== "—"; });
+    if (!hasPrice) throw new Error("Dữ liệu không hợp lệ");
+    return { updated: updated, items: items };
+  }
+
+  function cell(cls, text) {
+    var d = document.createElement("div");
+    d.className = cls;
+    d.textContent = text;
+    return d;
+  }
+
+  function fit() {
+    var box = $("rows");
+    var list = box.querySelectorAll(".row");
+    if (!list.length) return;
+    var rowH = box.clientHeight / list.length;
+    var size = Math.min(rowH * 0.46, window.innerWidth * 0.033);
+    function apply() {
+      list.forEach(function (row) {
+        row.children[0].style.fontSize = size * 0.8 + "px";
+        row.children[1].style.fontSize = size + "px";
+        row.children[2].style.fontSize = size + "px";
+      });
+    }
+    function overflow() {
+      return Array.prototype.some.call(box.querySelectorAll(".row>div"), function (d) {
+        return d.scrollWidth > d.clientWidth + 1 || d.scrollHeight > d.clientHeight + 1;
+      });
+    }
+    apply();
+    while (size > 9 && overflow()) { size -= 1; apply(); }
+
+    // Thu nhỏ riêng từng tên dài cho đến khi nằm gọn trong ô
+    list.forEach(function (row) {
+      var box = row.children[0], label = box.firstChild;
+      var f = size * 0.8;
+      while (f > 9 && (label.offsetHeight > row.clientHeight * 0.9 || label.scrollWidth > box.clientWidth * 0.96)) {
+        f -= 1;
+        box.style.fontSize = f + "px";
+      }
+    });
+  }
+
+  function render(data) {
+    $("updated").textContent = data.updated || "--";
+    var signature = JSON.stringify(data.items);
+    if (signature === lastSignature) return;
+    var frag = document.createDocumentFragment();
+    var next = {}, changed = [];
+    data.items.forEach(function (p) {
+      var row = cell(/nhẫn ép vỉ/i.test(p.name.normalize("NFC")) ? "row hot" : "row", "");
+      var buy = cell("price", p.buy), sell = cell("price", p.sell);
+      var old = oldPrices[p.name];
+      if (old && old.buy !== p.buy) changed.push(buy);
+      if (old && old.sell !== p.sell) changed.push(sell);
+      var name = cell("name", ""), label = document.createElement("span");
+      label.textContent = p.name;
+      name.appendChild(label);
+      row.append(name, buy, sell);
+      frag.appendChild(row);
+      next[p.name] = p;
+    });
+    $("rows").replaceChildren(frag);
+    oldPrices = next;
+    lastSignature = signature;
+    fit();
+    changed.forEach(function (el) { el.classList.add("changed"); });
+    setTimeout(function () {
+      changed.forEach(function (el) { el.classList.remove("changed"); });
+    }, 3000);
+  }
+
+  function setStatus(ok, text) {
+    $("status").textContent = text;
+    $("status").className = ok ? "ok" : "bad";
+  }
+
+  function refresh() {
+    if (loading) return;
+    loading = true;
+    loadRows()
+      .then(function (rows) {
+        render(extract(rows));
+        setStatus(true, "● ĐANG KẾT NỐI");
+      })
+      .catch(function (err) {
+        console.error(err);
+        if (!lastSignature) $("rows").replaceChildren(cell("msg", "Chưa đọc được giá: " + err.message));
+        setStatus(false, "● MẤT KẾT NỐI");
+      })
+      .finally(function () { loading = false; });
+  }
+
+  function tick() {
+    var now = new Date(), tz = { timeZone: "Asia/Ho_Chi_Minh" };
+    $("time").textContent = now.toLocaleTimeString("vi-VN", Object.assign({ hour12: false }, tz));
+    $("date").textContent = now.toLocaleDateString("vi-VN",
+      Object.assign({ weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" }, tz));
+  }
+
+  function loadChart() {
+    var wrap = document.createElement("div");
+    wrap.className = "tradingview-widget-container";
+    wrap.style.cssText = "position:absolute;inset:0";
+    var inner = document.createElement("div");
+    inner.className = "tradingview-widget-container__widget";
+    inner.style.cssText = "width:100%;height:100%";
+    var s = document.createElement("script");
+    s.src = "https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js";
+    s.async = true;
+    s.textContent = JSON.stringify({
+      autosize: true, symbol: "OANDA:XAUUSD", interval: "1", style: "1",
+      timezone: "Asia/Ho_Chi_Minh", theme: "dark", locale: "vi_VN",
+      backgroundColor: "#131013", hide_top_toolbar: true, hide_side_toolbar: true,
+      hide_legend: false, hide_volume: true, allow_symbol_change: false,
+      withdateranges: false, save_image: false, calendar: false
+    });
+    s.onerror = function () {
+      wrap.innerHTML = '<div class="msg">Chưa tải được biểu đồ, đang thử lại...</div>';
+      setTimeout(loadChart, 60000);
+    };
+    wrap.append(inner, s);
+    $("tv").replaceChildren(wrap);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+  loadChart();
+  refresh();
+  setInterval(refresh, REFRESH_MS);
+  window.addEventListener("resize", fit);
+  window.addEventListener("online", function () { refresh(); loadChart(); });
+  window.addEventListener("offline", function () { setStatus(false, "● MẤT KẾT NỐI"); });
+  if (document.fonts) document.fonts.ready.then(fit);
+})();
+</script>
+</body>
+</html>
