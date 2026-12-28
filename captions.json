@@ -4,62 +4,1002 @@
     {
       "id": "VS001",
       "category": "tiet-kiem",
-      "text": "Tiết kiệm ngày hôm nay, mỗi tháng làm một phân thì chả mấy quý vị nhỉ? Có bao nhiêu tích góp bấy nhiêu, quan trọng là mình có thói quen dành dụm. 💛"
+      "text": "Để dành không cần đợi dư dả mới bắt đầu. Hôm nay một ít, tháng sau thêm một ít, cả nhà cứ đều tay là được. Cái quý nhất là thói quen, còn con số rồi sẽ tự lớn dần theo năm tháng 🌱"
     },
     {
       "id": "VS002",
       "category": "doi-thuong",
-      "text": "Tiền kiếm được đã vất vả, tiêu đi thì nhanh mà dành dụm được lại chẳng dễ dàng. Thôi thì mỗi tháng một chút, lâu lâu nhìn lại cũng có thành quả quý vị nhỉ!"
+      "text": "Sáng sớm nghe tiếng chổi quét sân, mùi cơm mới từ bếp bay ra, tự nhiên thấy đời cũng hiền. Chúc cả nhà một ngày làm việc nhẹ nhàng, gặp toàn người dễ thương nhé ☀️"
     },
     {
       "id": "VS003",
       "category": "vui-ve",
-      "text": "Người ta có sở thích sưu tầm đủ thứ, còn mình cứ thích dành dụm vàng mỗi tháng một chút. Chẳng cần nhiều ngay từ đầu, miễn là đều đặn cả nhà nhỉ! 😁"
+      "text": "Ví tiền của tôi có một tài năng đặc biệt: đầu tháng mập mạp tự tin, giữa tháng đã giảm cân thành công. Ai có chiếc ví “eo thon” giống vậy điểm danh cho đỡ tủi nào 😂"
     },
     {
       "id": "VS004",
-      "category": "tiet-kiem",
-      "text": "Không cần đợi có thật nhiều tiền mới bắt đầu tiết kiệm. Mỗi tháng dành riêng một chút, lâu ngày nhìn lại cũng thấy vui vì mình đã cố gắng."
+      "category": "gia-vang",
+      "text": "Giá vàng có hôm lên, có hôm xuống, có hôm đứng yên như đang nghĩ ngợi. Cả nhà xem bảng cứ bình tĩnh, tính theo việc mình cần chứ đừng chạy theo từng nhịp một 📊"
     },
     {
       "id": "VS005",
       "category": "tinh-cam",
-      "text": "Mỗi ngày mở cửa đón khách, Văn Sang luôn mong mọi người làm ăn thuận lợi, gia đình bình an và dành dụm được nhiều hơn. Cảm ơn cả nhà đã luôn tin tưởng và ủng hộ!"
+      "text": "Buôn bán lâu năm, điều ấm lòng nhất là câu “tôi quen mua ở đây rồi”. Nghe giản dị mà gói cả niềm tin. Xin cảm ơn các cô bác đã thương, tiệm nhớ lắm ạ 🙏"
     },
     {
       "id": "VS006",
-      "category": "doi-thuong",
-      "text": "Có những khoản tiền tiêu đi là hết, nhưng có những khoản mình dành dụm hôm nay sẽ khiến mình vui khi nhìn lại ngày mai. Cả nhà thấy có đúng không ạ?"
+      "category": "tiet-kiem",
+      "text": "Con heo đất ngày bé dạy mình một bài học hay lắm: nhét vào thì dễ, muốn lấy ra phải đập. Người lớn mình cũng nên có một “con heo” khó đập như thế, các bác nhỉ? 🐷"
     },
     {
       "id": "VS007",
-      "category": "vui-ve",
-      "text": "Tháng nào cũng tự nhủ phải tiết kiệm, rồi cuối tháng lại tự hỏi tiền đi đâu mất tiêu. 😁 Thôi thì bắt đầu từ một chút mỗi tháng vậy cả nhà ạ!"
+      "category": "doi-thuong",
+      "text": "Mưa thế này đi đâu cũng ngại. Các bác nhớ mang áo mưa, đi chậm một chút, đến muộn vài phút chẳng sao. Ở nhà còn có người đang ngóng mình về nguyên vẹn đấy ạ 🌧️"
     },
     {
       "id": "VS008",
-      "category": "gia-vang",
-      "text": "Văn Sang lại gửi bảng giá mới để cả nhà tiện theo dõi đây ạ. Mua bán hay tham khảo thì cứ xem giá rõ ràng, cân nhắc theo nhu cầu của mình nhé!"
+      "category": "vui-ve",
+      "text": "Định bụng tháng này không mua gì. Kiên trì được hẳn một buổi sáng, đến trưa thấy nồi chiên giảm giá. Quyết tâm của tôi và của quý vị, bên nào thọ hơn ạ? 🤭"
     },
     {
       "id": "VS009",
-      "category": "tinh-cam",
-      "text": "Một cửa hàng có thể đông khách hôm nay, nhưng điều quý nhất là khách vẫn nhớ và tin tưởng mình ngày mai. Văn Sang luôn trân trọng tình cảm ấy. 💛"
+      "category": "gia-vang",
+      "text": "Sắp giao dịch, các bác nhớ nhìn đủ hai cột mua vào và bán ra. Khoảng cách giữa hai số ấy quan trọng lắm, hiểu rõ rồi quyết thì khỏi bỡ ngỡ về sau."
     },
     {
       "id": "VS010",
-      "category": "tiet-kiem",
-      "text": "Mỗi tháng tích một chút, không cần vội vàng, cũng chẳng cần so sánh với ai. Mình cứ cố gắng trong khả năng của mình là đáng quý rồi."
+      "category": "tinh-cam",
+      "text": "Chữ tín không treo được lên tường như bảng hiệu. Nó nằm ở từng lần cân, từng câu trả lời, từng lời hẹn giữ đúng. Gây dựng cả đời, sơ sẩy một buổi là mất, nên chẳng dám lơ là."
     },
     {
       "id": "VS011",
-      "category": "doi-thuong",
-      "text": "Có tiền thì lo cho gia đình, có khoản dư thì nghĩ đến chuyện dành dụm. Cuộc sống cứ từng bước như thế, miễn sao ngày mai tốt hơn hôm qua một chút."
+      "category": "tiet-kiem",
+      "text": "Lương vừa về, mọi người thử cất riêng một phần trước rồi hãy tính chuyện chi tiêu. Chờ cuối tháng còn thừa mới để dành thì thường là... chẳng thấy thừa đâu cả, đúng không ạ?"
     },
     {
       "id": "VS012",
+      "category": "doi-thuong",
+      "text": "Bữa cơm đủ mặt bây giờ hiếm hơn ngày trước. Người tăng ca, đứa học thêm, người ôm điện thoại. Tối nay mọi người thử cất máy nửa tiếng, hỏi nhau hôm nay thế nào xem."
+    },
+    {
+      "id": "VS013",
+      "category": "tiet-kiem",
+      "text": "Ly trà sữa không có lỗi gì đâu nha. Chỉ là thỉnh thoảng nhịn một ly, bỏ tiền ấy vào ống, cuối năm mở ra cũng thấy vui đáo để. Cả nhà đang nhịn món gì để dành dụm nào?"
+    },
+    {
+      "id": "VS014",
+      "category": "vui-ve",
+      "text": "Tiền không mọc trên cây, chuyện đó ai cũng biết. Cái lạ là nó biết bay, mà bay rất êm, chẳng để lại lời nhắn nào. Cả nhà phát hiện “cánh” của nó giấu đâu chưa?"
+    },
+    {
+      "id": "VS015",
       "category": "gia-vang",
-      "text": "Cả nhà cần tham khảo giá vàng thì Văn Sang cập nhật bảng giá hôm nay ở đây nhé. Thông tin rõ ràng để mọi người chủ động theo dõi và lựa chọn theo nhu cầu."
+      "text": "Chiếc nhẫn cưới đeo lâu ngày xước nhẹ, mờ đi đôi chút, vậy mà chẳng ai nỡ đổi. Giá trị của vàng đo được bằng cân, còn kỷ niệm trên đó thì cân nào cho xuể 💍"
+    },
+    {
+      "id": "VS016",
+      "category": "tinh-cam",
+      "text": "Khách ghé hỏi giá rồi về, tiệm vẫn vui. Mua bán là chuyện đúng lúc đúng cảnh, còn chén nước, câu chào thì lúc nào cũng sẵn. Cả nhà đi ngang cứ tự nhiên nhé 🍵"
+    },
+    {
+      "id": "VS017",
+      "category": "doi-thuong",
+      "text": "Mẹ gọi điện chẳng có việc gì, chỉ hỏi ăn cơm chưa. Đang bận cũng nhớ trả lời tử tế nhé cả nhà. Rồi sẽ có lúc mình thèm nghe lại đúng câu hỏi ấy 📞"
+    },
+    {
+      "id": "VS018",
+      "category": "tiet-kiem",
+      "text": "Người xưa nói kiến tha lâu cũng đầy tổ. Nghe cũ mà ngẫm lại chẳng sai chút nào. Mình không cần tha miếng thật to, chỉ cần hôm nào cũng nhớ mình đang xây tổ cho ai 🐜"
+    },
+    {
+      "id": "VS019",
+      "category": "doi-thuong",
+      "text": "Đầu tuần uể oải là chuyện thường tình. Pha ấm trà, làm việc dễ trước, việc khó sau, đến trưa là vào guồng ngay. Quý vị có bí quyết gì để thứ Hai bớt dài không?"
+    },
+    {
+      "id": "VS020",
+      "category": "vui-ve",
+      "text": "Vợ bảo đi chợ mua mớ rau, lúc về xách theo cái chảo, đôi dép và chậu cây. Rau thì quên. Các ông chồng đừng cười, các anh ra hàng đồ câu cũng y hệt thôi 😆"
+    },
+    {
+      "id": "VS021",
+      "category": "gia-vang",
+      "text": "Vàng 24K mềm hơn, màu đậm ấm; vàng tuổi thấp cứng cáp, dễ chế tác kiểu cầu kỳ. Mỗi loại hợp một mục đích, mọi người cứ hỏi kỹ để chọn đúng thứ mình cần nhé."
+    },
+    {
+      "id": "VS022",
+      "category": "tinh-cam",
+      "text": "Vài vị khách ngày trước đi sắm nhẫn cưới, nay dắt con đến chọn đôi bông. Nhìn một lớp người lớn lên rồi lại tin nhau tiếp, người làm nghề thấy mình được thương nhiều."
+    },
+    {
+      "id": "VS023",
+      "category": "tiet-kiem",
+      "text": "Sổ chi tiêu nhìn thì khô khan, vậy mà ghi vài tuần là biết tiền mình hay “đi chơi” ở đâu. Biết rồi thì giữ lại cũng dễ hơn. Các bác có còn thói quen ghi sổ không ạ?"
+    },
+    {
+      "id": "VS024",
+      "category": "doi-thuong",
+      "text": "Bố ít nói nhưng xe con hết xăng là bố biết, quạt hỏng là bố sửa, con về muộn là đèn còn sáng. Có những yêu thương chẳng bao giờ thành lời, mà để ý mới thấy 🏠"
+    },
+    {
+      "id": "VS025",
+      "category": "vui-ve",
+      "text": "Nghe nói người thành công dậy lúc năm giờ sáng. Tôi cũng dậy năm giờ, đi vệ sinh xong ngủ tiếp. Chắc thành công của tôi đang ở ca chiều, các bác đừng lo."
+    },
+    {
+      "id": "VS026",
+      "category": "gia-vang",
+      "text": "Nhiều nhà có thói quen dành một chút vàng cho con cái lúc dựng vợ gả chồng. Góp từ khi cháu còn bé xíu, đến ngày vui trao tay, cha mẹ rưng rưng mà con cũng nhớ đời 🎀"
+    },
+    {
+      "id": "VS027",
+      "category": "tinh-cam",
+      "text": "Bác nào xem cân chưa rõ cứ bảo để cân lại. Tiệm không ngại đâu. Mắt thấy tai nghe đàng hoàng thì ra về mới yên bụng, lần sau gặp nhau cười cũng tươi hơn ⚖️"
+    },
+    {
+      "id": "VS028",
+      "category": "tiet-kiem",
+      "text": "Khoản phòng thân giống cái áo mưa trong cốp xe. Trời nắng thì thấy vướng, đến lúc mưa rào mới cảm ơn mình hôm trước đã chịu nhét vào. Chuẩn bị sớm bao giờ cũng nhẹ lòng hơn ☔"
+    },
+    {
+      "id": "VS029",
+      "category": "doi-thuong",
+      "text": "Làm cả ngày mệt rã rời, về thấy con chạy ra ôm chân là đỡ đi phân nửa. Nửa còn lại chắc phải nhờ bát canh chua và giấc ngủ sớm mới hết được ạ."
+    },
+    {
+      "id": "VS030",
+      "category": "tiet-kiem",
+      "text": "Mục tiêu to quá dễ làm người ta nản. Cả nhà cứ chia nhỏ ra: tuần này giữ được chừng này, tháng này được chừng kia. Đi từng bậc thì cầu thang cao mấy cũng lên tới nơi."
+    },
+    {
+      "id": "VS031",
+      "category": "vui-ve",
+      "text": "Cất tiền kỹ quá cũng khổ. Nhét vào túi áo mùa đông, đến năm sau lạnh mới tìm thấy, mừng như trúng lộc. Tự mình thưởng mình bằng tiền của mình, vẫn vui như thường 🧥"
+    },
+    {
+      "id": "VS032",
+      "category": "gia-vang",
+      "text": "Phiếu mua vàng tuy là mảnh giấy nhỏ nhưng nên cất cẩn thận, chụp thêm một tấm ảnh phòng khi thất lạc. Lúc cần đối chiếu, đỡ phải lục tung cả nhà lên ạ 🧾"
+    },
+    {
+      "id": "VS033",
+      "category": "tinh-cam",
+      "text": "Nghề vàng làm việc với những thứ nhỏ xíu mà giá trị lớn. Một ly cũng phải ra một ly. Cái tính cẩn thận ấy, tiệm xem như lời cảm ơn gửi lại người đã tin mình."
+    },
+    {
+      "id": "VS034",
+      "category": "doi-thuong",
+      "text": "Hàng xóm đưa sang rổ rau, mình gửi lại đĩa xôi. Chẳng ai tính hơn thiệt mà tình nghĩa cứ dày thêm. Khu nhà các bác còn cái nếp có qua có lại ấy không? 🥬"
+    },
+    {
+      "id": "VS035",
+      "category": "tiet-kiem",
+      "text": "Có người để dành bằng phong bì, người dùng ống tre, người lại thích mua chút vàng cất tủ. Cách nào cũng được, miễn hợp túi tiền và giữ cho chắc. Nhà mình đang theo cách nào ạ?"
+    },
+    {
+      "id": "VS036",
+      "category": "vui-ve",
+      "text": "Quỹ đen của các đấng mày râu thường ở những nơi rất “bất ngờ”: trong giày, sau khung ảnh, giữa cuốn sổ. Bất ngờ với ai chứ các chị nhà biết hết rồi ạ 🕵️‍♀️"
+    },
+    {
+      "id": "VS037",
+      "category": "gia-vang",
+      "text": "Đeo vàng đi tắm biển hay ngâm suối nóng dễ làm món đồ xỉn màu, lỏng chốt. Trước khi xuống nước quý vị nhớ tháo ra cất kỹ, giữ của cũng là giữ luôn niềm vui chuyến đi."
+    },
+    {
+      "id": "VS038",
+      "category": "tinh-cam",
+      "text": "Nhiều khi khách đến chẳng phải để mua, mà để hỏi xem món đồ cũ còn sửa được không. Được nhờ việc ấy tiệm quý lắm, vì người ta đã nghĩ đến mình đầu tiên 🛠️"
+    },
+    {
+      "id": "VS039",
+      "category": "doi-thuong",
+      "text": "Nghề nào cũng có nỗi vất vả riêng. Người phơi nắng, người thức đêm, người cười suốt ngày để chiều khách. Xin gửi lời hỏi thăm tới tất cả những ai đang cặm cụi vì gia đình."
+    },
+    {
+      "id": "VS040",
+      "category": "tiet-kiem",
+      "text": "Tiết kiệm không phải là sống khổ. Vẫn ăn bữa ngon, vẫn mua món cần, chỉ bớt những thứ mua xong rồi quên mất trong góc tủ. Ví đỡ kêu mà nhà cũng đỡ chật 😄"
+    },
+    {
+      "id": "VS041",
+      "category": "tiet-kiem",
+      "text": "Một tờ tiền lẻ bỏ ống hôm nay trông chẳng đáng gì. Nhưng ba trăm ngày cộng lại thì khác hẳn đấy các bác. Việc nhỏ làm lâu thường có kết quả khiến chính mình bất ngờ."
+    },
+    {
+      "id": "VS042",
+      "category": "doi-thuong",
+      "text": "Chủ nhật dọn nhà, lục ra cuốn ảnh cũ, thế là ngồi xem hết cả buổi. Nhà chưa sạch mà lòng đầy kỷ niệm. Ảnh cưới của các bác giờ còn cất ở đâu ạ? 📷"
+    },
+    {
+      "id": "VS043",
+      "category": "vui-ve",
+      "text": "Hễ nói “mua cái này dùng lâu dài lắm”, món đồ ấy lại nằm yên trong tủ cũng lâu dài thật. Không sai lời hứa đâu nhé, chỉ sai chữ “dùng” thôi 😅"
+    },
+    {
+      "id": "VS044",
+      "category": "gia-vang",
+      "text": "Thấy người ta xếp hàng, mình cũng sốt ruột muốn theo. Khoan đã cả nhà ơi, hỏi mình trước: tiền này bao giờ cần dùng? Có vay mượn không? Trả lời xong rồi quyết cũng chưa muộn."
+    },
+    {
+      "id": "VS045",
+      "category": "tinh-cam",
+      "text": "Lời nói thật đôi lúc làm mất một món hàng: “Cái này bác chưa cần đổi đâu.” Không sao cả. Giữ được sự yên tâm của khách, đường dài mới còn gặp lại nhau."
+    },
+    {
+      "id": "VS046",
+      "category": "tiet-kiem",
+      "text": "Muốn dạy con quý đồng tiền, có khi chẳng cần giảng nhiều. Sắm cho cháu một cái ống, hai mẹ con cùng bỏ, cùng đếm, cùng chờ. Cháu học được sự kiên nhẫn, mình cũng được nhắc lại 👨‍👩‍👧"
+    },
+    {
+      "id": "VS047",
+      "category": "doi-thuong",
+      "text": "Chợ sớm vẫn vui nhất. Cô bán cá gọi từ đầu ngõ, chị hàng rau dúi thêm nắm hành. Mua bán mà như thăm nhau, siêu thị to mấy cũng khó có được cái không khí ấy."
+    },
+    {
+      "id": "VS048",
+      "category": "vui-ve",
+      "text": "Toán lớp một: có một trăm, tiêu hết tám mươi, còn hai mươi. Toán người lớn: có một trăm, tiêu một trăm hai, không hiểu vì sao. Xin cao nhân giải giúp bài này!"
+    },
+    {
+      "id": "VS049",
+      "category": "gia-vang",
+      "text": "“Chỉ”, “phân”, “ly”, “lai” nghe qua thấy rối, thật ra dễ nhớ: một lượng mười chỉ, một chỉ mười phân, một phân mười ly. Các bạn trẻ lưu lại, đi mua khỏi ngơ ngác nhé 📏"
+    },
+    {
+      "id": "VS050",
+      "category": "tinh-cam",
+      "text": "Trời mưa mà các cô bác vẫn ghé, áo ướt một bên vai. Tiệm chỉ biết mời ngồi, đưa khăn, rót chén trà nóng. Cái tình qua lại ấy không nằm trên tờ phiếu nào cả ☂️"
+    },
+    {
+      "id": "VS051",
+      "category": "tiet-kiem",
+      "text": "Trước khi mua một món, mọi người thử để nó nằm trong đầu qua một đêm. Sáng ra vẫn cần thì mua, còn quên mất rồi thì chúc mừng, mình vừa để dành được một khoản!"
+    },
+    {
+      "id": "VS052",
+      "category": "doi-thuong",
+      "text": "Người lớn đôi khi cũng muốn được hỏi “có mệt không”. Tối nay mọi người thử nói câu đó với vợ, chồng hay cha mẹ mình. Ba chữ thôi mà có người nghe xong rơm rớm đấy 💛"
+    },
+    {
+      "id": "VS053",
+      "category": "tiet-kiem",
+      "text": "Năm ngón tay có ngón dài ngón ngắn, tiền lương cũng nên chia phần: phần ăn, phần học, phần hiếu hỉ và một phần cất kỹ. Chia rõ từ đầu thì cuối tháng bớt vò đầu ✋"
+    },
+    {
+      "id": "VS054",
+      "category": "vui-ve",
+      "text": "Heo đất nhà tôi nhịn đói từ hôm rằm, nhìn chủ bằng ánh mắt trách móc. Thôi chiều nay cho nó ăn tờ lẻ lấy thảo, kẻo nó đòi nghỉ việc thì gay 🐖"
+    },
+    {
+      "id": "VS055",
+      "category": "gia-vang",
+      "text": "Lắc tay bà để lại cho mẹ, mẹ lại cất chờ con gái lớn. Món đồ đi qua ba đời, mỗi người đeo một quãng. Nhà các bác có món vàng nào “gia truyền” như thế không?"
+    },
+    {
+      "id": "VS056",
+      "category": "tinh-cam",
+      "text": "Người quen hay gọi “cô chủ”, “chú chủ” từ đầu ngõ, chưa vào cửa đã hỏi thăm sức khoẻ. Buôn bán mà được coi như bà con thì mệt mấy cũng thấy đáng 😊"
+    },
+    {
+      "id": "VS057",
+      "category": "doi-thuong",
+      "text": "Trời trở gió rồi, nhà có người già trẻ nhỏ nhớ đóng cửa, giữ ấm cổ. Tiền thuốc đắt một, công chăm đau xót mười. Khoẻ mạnh là cái lộc lớn nhất trong nhà."
+    },
+    {
+      "id": "VS058",
+      "category": "tiet-kiem",
+      "text": "Bà nội trợ giỏi thường có một “quỹ bí mật” mà cả nhà chỉ biết đến lúc cần gấp. Xin gửi một tràng vỗ tay tới những tay hòm chìa khoá thầm lặng ấy 👏"
+    },
+    {
+      "id": "VS059",
+      "category": "doi-thuong",
+      "text": "Con đi học xa, gọi về chỉ bảo “con ổn”. Cha mẹ nghe là biết ổn thật hay đang gắng. Các cháu ở xa nhớ kể thêm vài câu, ở nhà chẳng cần quà, chỉ cần tin."
+    },
+    {
+      "id": "VS060",
+      "category": "vui-ve",
+      "text": "Đứng trước gương hỏi nên mua áo mới không, gương im lặng, mà im lặng là đồng ý. Đến lúc hỏi ví thì ví kịch liệt phản đối. Trong nhà nên nghe ai đây cả nhà?"
+    },
+    {
+      "id": "VS061",
+      "category": "gia-vang",
+      "text": "Vàng để dành thì nên cất nơi kín, khô, ít người biết, đừng tiện tay kể khắp xóm. Cẩn thận một chút chẳng thừa. Của mình làm ra, mình giữ cho trọn vẹn 🔐"
+    },
+    {
+      "id": "VS062",
+      "category": "tinh-cam",
+      "text": "Mang cả khoản dành dụm đến đổi lấy một món vàng, ai chẳng hồi hộp. Hiểu điều đó nên người đứng quầy càng phải từ tốn, nói rõ, làm chậm mà chắc. Của khách là công sức bao ngày."
+    },
+    {
+      "id": "VS063",
+      "category": "tiet-kiem",
+      "text": "Đừng so số tiền mình dành được với người khác. Người lương cao, người nhà đông con, mỗi cảnh một khác. So với chính mình tháng trước là đủ, nhích lên chút nào mừng chút ấy."
+    },
+    {
+      "id": "VS064",
+      "category": "doi-thuong",
+      "text": "Sau một ngày chạy ngược chạy xuôi, được ngồi ghế nhựa trước hiên, quạt phe phẩy, nghe chuyện làng chuyện xóm cũng là hưởng thụ. Hạnh phúc nhiều khi rẻ bất ngờ, cả nhà nhỉ? 🪑"
+    },
+    {
+      "id": "VS065",
+      "category": "vui-ve",
+      "text": "Lộ trình giàu sang của tôi gồm ba bước: làm việc chăm, chi tiêu khéo, và bớt lướt giỏ hàng. Hai bước đầu tạm ổn, bước ba đang xin gia hạn thêm một kiếp 🙈"
+    },
+    {
+      "id": "VS066",
+      "category": "gia-vang",
+      "text": "Con số trên bảng là giá tại thời điểm cập nhật thôi ạ, trong ngày vẫn có thể đổi. Trước khi mang vàng đến hay chuẩn bị tiền, mọi người hỏi lại một câu cho chắc."
+    },
+    {
+      "id": "VS067",
+      "category": "tinh-cam",
+      "text": "Nếu có điều gì chưa vừa ý, mong mọi người cứ nói thẳng. Một lời góp ý nghe hơi ngại nhưng quý hơn im lặng rồi xa. Tiệm lắng nghe để lần sau tươm tất hơn ạ."
+    },
+    {
+      "id": "VS068",
+      "category": "tiet-kiem",
+      "text": "Trồng một cây ăn quả, năm đầu chỉ thấy lá. Dành dụm cũng vậy, mấy tháng đầu nhìn chẳng bõ công. Cứ chăm đều, đến lúc cần hái mới thấy những ngày kiên trì không hề uổng 🌳"
+    },
+    {
+      "id": "VS069",
+      "category": "doi-thuong",
+      "text": "Vợ chồng nào chẳng có lúc to tiếng. Giận thì giận, cơm vẫn phần, đèn vẫn để. Cái nghĩa ở với nhau lâu năm nằm trong mấy việc lặng thinh ấy chứ đâu xa."
+    },
+    {
+      "id": "VS070",
+      "category": "tiet-kiem",
+      "text": "Tiền thưởng, tiền lì xì, khoản làm thêm bất chợt, cả nhà thử giữ lại một nửa xem. Nửa kia cứ tiêu cho vui. Vừa được hưởng, vừa có phần cho mai sau, chẳng ai thiệt."
+    },
+    {
+      "id": "VS071",
+      "category": "vui-ve",
+      "text": "Con hỏi bố mẹ lấy tiền ở đâu. Bảo lấy ở cây rút tiền, cháu liền giục ra rút thật nhiều. Bài học kinh tế đầu đời phải dạy lại từ đầu các bác ạ."
+    },
+    {
+      "id": "VS072",
+      "category": "gia-vang",
+      "text": "Không phải món nào lấp lánh cũng là vàng, không phải vàng nào cũng cùng tuổi. Khi mua, các bác hỏi rõ hàm lượng, trọng lượng và giữ giấy tờ. Hỏi kỹ chẳng ai cười đâu."
+    },
+    {
+      "id": "VS073",
+      "category": "tinh-cam",
+      "text": "Cụ già đếm lại tiền hai ba lượt, mắt kém tay run. Mình cứ kiên nhẫn đợi, đếm cùng cho chắc. Ai rồi cũng đến tuổi ấy, được người khác thong thả với mình là phúc 👵"
+    },
+    {
+      "id": "VS074",
+      "category": "doi-thuong",
+      "text": "Đang đèn đỏ, thấy anh shipper tranh thủ cắn miếng bánh mì. Ai cũng đang cố phần mình. Ra đường nhường nhau một chút, bớt tiếng còi, ngày của người ta có khi dễ thở hơn."
+    },
+    {
+      "id": "VS075",
+      "category": "tiet-kiem",
+      "text": "Ngày xưa các cụ bớt một nắm gạo bỏ hũ mỗi khi nấu cơm. Nắm gạo bé tí mà qua được cả mùa giáp hạt. Cái nếp tằn tiện ấy bây giờ vẫn đáng học lắm ạ 🌾"
+    },
+    {
+      "id": "VS076",
+      "category": "vui-ve",
+      "text": "Người ta tập thể dục bằng tạ, tôi tập bằng cách khiêng hàng đặt mạng từ cổng vào nhà. Cơ tay lên trông thấy, số dư thì xuống thấy rõ. Được cái này mất cái kia 💪"
+    },
+    {
+      "id": "VS077",
+      "category": "gia-vang",
+      "text": "Người thích nhẫn trơn vì gọn, dễ cất. Người mê kiềng, mê dây vì còn đeo đi cỗ cho tươi. Của để dành hay đồ làm đẹp, mình rõ mục đích thì chọn nhanh lắm ✨"
+    },
+    {
+      "id": "VS078",
+      "category": "tinh-cam",
+      "text": "Niềm tin lớn chậm lắm, từ một lần hỏi thử, rồi mua món nhỏ, lâu dần mới gửi gắm việc lớn của gia đình. Được đi cùng quý vị qua từng bước ấy là điều tiệm trân trọng."
+    },
+    {
+      "id": "VS079",
+      "category": "doi-thuong",
+      "text": "Khởi đầu ngày mới, các bác thử nhẩm ba điều đáng mừng: nhà còn đủ người, chân còn đi được, việc còn để làm. Đếm thế thôi mà tự nhiên bớt than thở hẳn 🌤️"
+    },
+    {
+      "id": "VS080",
+      "category": "tiet-kiem",
+      "text": "Kế hoạch tiết kiệm hay nhất là kế hoạch mình theo được. Đặt quá chặt, được vài hôm lại bung ra tiêu bù. Thà nhẹ tay mà bền còn hơn gồng mình được đúng một tuần 😅"
+    },
+    {
+      "id": "VS081",
+      "category": "tiet-kiem",
+      "text": "Ai cũng có một ước mơ cần đến tiền: sửa cái mái, đổi chiếc xe, cho con đi học xa. Viết nó ra dán lên tủ, mỗi lần muốn tiêu vặt nhìn một cái là tỉnh liền ✨"
+    },
+    {
+      "id": "VS082",
+      "category": "doi-thuong",
+      "text": "Ngày giỗ, con cháu mỗi người một tay, đứa nhặt rau đứa lau mâm. Cỗ bàn mệt thật nhưng thiếu cảnh ấy lại nhớ. Gốc rễ gia đình được giữ từ những hôm đông đúc như vậy."
+    },
+    {
+      "id": "VS083",
+      "category": "vui-ve",
+      "text": "Hẹn lòng ăn cơm nhà cho đỡ tốn. Mở tủ lạnh thấy hai quả cà và nửa miếng đậu nhìn nhau buồn bã. Ai có món gì cứu được bộ đôi này chỉ giúp với 🍆"
+    },
+    {
+      "id": "VS084",
+      "category": "gia-vang",
+      "text": "Giá lên, người có vàng khấp khởi, người định mua tần ngần. Giá xuống thì đổi vai. Một tấm bảng mà bao nhiêu tâm trạng. Hôm nay quý vị đang ở phe nào ạ? 😄"
+    },
+    {
+      "id": "VS085",
+      "category": "tinh-cam",
+      "text": "Có đôi trẻ vào chọn nhẫn, anh nhìn giá, chị nhìn anh, rồi cả hai chọn chiếc vừa sức mà cười rạng rỡ. Cảnh ấy đẹp lắm, chúc mọi mối duyên đều biết thương nhau như thế 💑"
+    },
+    {
+      "id": "VS086",
+      "category": "tiet-kiem",
+      "text": "Góp ít một không làm mình giàu sau một đêm, nhưng cho mình cảm giác đang làm chủ. Biết trong tủ có chút của để dành, ngủ cũng ngon hơn hẳn, các bác thấy có phải không?"
+    },
+    {
+      "id": "VS087",
+      "category": "doi-thuong",
+      "text": "Học trò đi thi, cha mẹ đứng ngoài cổng còn run hơn con. Kết quả thế nào cũng được, cố hết sức là giỏi rồi. Chúc các sĩ tử nhà mình vững tâm, làm bài thật bình tĩnh ✏️"
+    },
+    {
+      "id": "VS088",
+      "category": "vui-ve",
+      "text": "Trí nhớ con người lạ lắm: mật khẩu vừa đặt đã quên, còn đứa bạn mượn năm chục từ ba năm trước thì nhớ rõ cả màu áo nó mặc hôm ấy. Kỳ diệu chưa!"
+    },
+    {
+      "id": "VS089",
+      "category": "gia-vang",
+      "text": "Vệ sinh dây chuyền tại nhà chỉ nên dùng nước ấm, chút xà phòng dịu và khăn mềm. Đừng chà mạnh bằng bàn chải cứng, món nào đính đá càng phải nhẹ tay, kẻo tiếc 🧼"
+    },
+    {
+      "id": "VS090",
+      "category": "tinh-cam",
+      "text": "Cảm ơn những người bạn đã theo dõi trang, bấm một cái thích, để lại lời chào. Có thể chưa từng gặp mặt, nhưng thấy tên quen xuất hiện là đầu này đã vui rồi 💬"
+    },
+    {
+      "id": "VS091",
+      "category": "tiet-kiem",
+      "text": "Đi chợ mang theo tờ giấy ghi sẵn là mẹo cũ mà linh. Không có giấy, ra về lúc nào cũng dư vài món “thấy rẻ thì mua”. Đồng tiền giữ được bắt đầu từ cái làn đi chợ 🛒"
+    },
+    {
+      "id": "VS092",
+      "category": "doi-thuong",
+      "text": "Có những hôm chẳng làm được việc gì ra hồn. Không sao đâu ạ, người chứ có phải máy đâu. Ngủ một giấc cho tròn, mai dậy tính tiếp, việc vẫn còn đó chờ mình mà 😌"
+    },
+    {
+      "id": "VS093",
+      "category": "tiet-kiem",
+      "text": "Tuổi hai mươi để dành được một chút là giỏi, ba mươi giữ được đều là hay, sáu mươi vẫn còn thói quen ấy thì đáng nể. Chẳng bao giờ sớm quá, cũng chưa hẳn là muộn."
+    },
+    {
+      "id": "VS094",
+      "category": "vui-ve",
+      "text": "Đi đám cưới mùa cao điểm, phong bì bay như lá mùa thu. Chúc cô dâu chú rể trăm năm hạnh phúc, chúc ví khách mời sớm bình phục sau đợt này 💌"
+    },
+    {
+      "id": "VS095",
+      "category": "gia-vang",
+      "text": "Cưới xin nhà mình thường có đôi bông, sợi dây, chiếc kiềng trao trước hai họ. Đó đâu chỉ là của cải, là lời cha mẹ gửi theo: đi đâu cũng có chỗ dựa nhé con."
+    },
+    {
+      "id": "VS096",
+      "category": "tinh-cam",
+      "text": "Giữ nghề đâu chỉ giữ cửa hàng, còn là giữ cái nếp cha ông dặn: đừng tham phần của người. Lãi ít mà ngủ yên, ra đường ngẩng mặt chào nhau, thế là được."
+    },
+    {
+      "id": "VS097",
+      "category": "doi-thuong",
+      "text": "Đám cưới đầu ngõ, nhạc mở từ sáng, người lớn bận bưng mâm, trẻ con chạy nhặt xác pháo giấy. Ồn thì ồn mà vui lây. Chúc đôi trẻ thương nhau dài lâu 💐"
+    },
+    {
+      "id": "VS098",
+      "category": "tiet-kiem",
+      "text": "Có tháng việc nhiều, để ra được kha khá. Có tháng đám cưới dồn dập, ống tiết kiệm đành nghỉ phép. Không sao đâu cả nhà, qua đợt rồi mình góp tiếp, đừng bỏ hẳn là được 💪"
+    },
+    {
+      "id": "VS099",
+      "category": "doi-thuong",
+      "text": "Gọi là “đi làm”, thật ra là đi đổi sức lấy tiền học, tiền điện, tiền sữa cho mấy đứa ở nhà. Nghĩ tới mặt chúng nó là lại dắt xe ra, đúng không các bác?"
+    },
+    {
+      "id": "VS100",
+      "category": "vui-ve",
+      "text": "Tìm được tờ tiền trong túi quần lúc giặt, tuy hơi nhũn nhưng niềm vui thì cứng cáp vô cùng. Đem phơi nắng cẩn thận như phơi bảo vật. Cả nhà từng “giặt tiền” chưa ạ?"
+    },
+    {
+      "id": "VS101",
+      "category": "gia-vang",
+      "text": "Đem vàng cũ đi đổi, cả nhà nên hỏi trước cách tính trọng lượng, tiền công và phần hao nếu có. Rõ ràng từ đầu thì cả người đổi lẫn người làm đều vui vẻ."
+    },
+    {
+      "id": "VS102",
+      "category": "tinh-cam",
+      "text": "Khách quên chiếc ô, cái mũ, có khi cả túi rau vừa mua. Tiệm cất đấy, ai nhận thì gửi lại đủ. Chuyện cỏn con thôi, nhưng sự tin cậy bắt đầu từ những việc như vậy 🧺"
+    },
+    {
+      "id": "VS103",
+      "category": "tiet-kiem",
+      "text": "Của để dành đẹp nhất là khoản chẳng phải vay mượn ai, chẳng phải thức trắng lo lắng. Nó lớn chậm nhưng hiền lành. Cả nhà cứ thong thả mà góp, không việc gì phải chạy theo người ta."
+    },
+    {
+      "id": "VS104",
+      "category": "doi-thuong",
+      "text": "Ông bà trông cháu cả ngày, lưng mỏi mà miệng vẫn cười. Chiều đón con, anh chị nhớ nói lời cảm ơn. Người nhà với nhau càng không nên coi sự giúp đỡ là đương nhiên 👵👴"
+    },
+    {
+      "id": "VS105",
+      "category": "vui-ve",
+      "text": "Có hai thứ biến mất nhanh nhất trên đời: đĩa nem rán lúc vừa bưng ra và đồng lương lúc vừa nhận. Nem còn kịp gắp một cái, chứ lương thì chưa kịp ngắm 🥲"
+    },
+    {
+      "id": "VS106",
+      "category": "gia-vang",
+      "text": "Mỗi năm vào ngày vía Thần Tài, nhiều người mua một chút lấy may. Lộc hay không còn nhờ siêng năng, khéo thu vén nữa. Mua vừa sức là đẹp, chẳng cần chen chúc cố cho bằng được."
+    },
+    {
+      "id": "VS107",
+      "category": "tinh-cam",
+      "text": "Mỗi người bước vào mang theo một câu chuyện: mừng con đỗ đạt, lo tiền chữa bệnh, sắm lễ cho ngày trọng đại. Vui thì chung vui, khó thì nói khẽ, đối đãi nhau bằng cái tình."
+    },
+    {
+      "id": "VS108",
+      "category": "tiet-kiem",
+      "text": "Tắt cái đèn thừa, khoá vòi nước kỹ, mang cơm đi làm vài bữa. Toàn chuyện cỏn con nghe mãi từ nhỏ, vậy mà cộng lại cũng thành tiền thật. Các bác còn mẹo nào hay chỉ con cháu với!"
+    },
+    {
+      "id": "VS109",
+      "category": "doi-thuong",
+      "text": "Tan làm sớm được một hôm, ghé mua ít hoa về cắm, hoặc bịch ngô nướng cho lũ trẻ. Chẳng cần dịp gì, nhà tự dưng có hội. Lâu rồi quý vị chưa mang gì về bất ngờ nhỉ?"
+    },
+    {
+      "id": "VS110",
+      "category": "tiet-kiem",
+      "text": "Hai vợ chồng cùng để dành thì nên nói rõ với nhau đang dành cho việc gì. Người góp kẻ tiêu dễ giận lắm ạ. Chung một đích đến, tự nhiên bữa cơm bàn chuyện tiền cũng vui."
+    },
+    {
+      "id": "VS111",
+      "category": "vui-ve",
+      "text": "Thầy bói phán năm nay tôi có số giữ của. Mừng quá trả lễ hậu hĩnh, về đến nhà mới ngẫm ra của vừa rời tay mất rồi. Thôi từ nay tự xem bói cho lành."
+    },
+    {
+      "id": "VS112",
+      "category": "gia-vang",
+      "text": "Vàng không sinh sôi như lúa ngoài đồng, giá cũng chẳng ai hứa trước được. Nhiều người giữ vàng vì thấy yên tâm lâu dài. Hiểu đúng như thế thì lòng đỡ thấp thỏm mỗi ngày."
+    },
+    {
+      "id": "VS113",
+      "category": "tinh-cam",
+      "text": "Một nụ cười lúc đón, một lời dặn đi đường cẩn thận lúc tiễn. Mấy thứ ấy chẳng tính vào tiền công, mà thiếu thì tiệm thấy buổi bán hàng cứ trống trống thế nào."
+    },
+    {
+      "id": "VS114",
+      "category": "doi-thuong",
+      "text": "Tuổi càng lớn càng thích yên. Không cần thắng ai trong câu chuyện, không cần ai cũng hiểu mình. Giữ được vài người thân tình, bữa ăn ngon miệng, thế là phúc dày rồi 🍵"
+    },
+    {
+      "id": "VS115",
+      "category": "tiet-kiem",
+      "text": "Mỗi lần định chốt giỏ hàng lúc nửa đêm, mọi người thử đóng điện thoại đi ngủ. Sáng dậy tỉnh táo, phân nửa món trong đó bỗng dưng hết hấp dẫn. Giấc ngủ cũng biết tiết kiệm đấy 😴"
+    },
+    {
+      "id": "VS116",
+      "category": "vui-ve",
+      "text": "Chị em nói “em chỉ xem thôi” thì anh em nên chuẩn bị tinh thần. Anh em nói “cái này rẻ mà” thì chị em nên kiểm tra lại giá. Nhà nào chẳng có mật mã riêng 😄"
+    },
+    {
+      "id": "VS117",
+      "category": "gia-vang",
+      "text": "Sợi dây bị đứt đừng vội bỏ vào góc rồi quên. Gom đủ mắt xích, gói lại cẩn thận mang đi hàn. Sửa khéo thì đeo tiếp được lâu, khỏi phải tiếc món đồ quen cổ 🔧"
+    },
+    {
+      "id": "VS118",
+      "category": "tinh-cam",
+      "text": "Được giới thiệu từ người này sang người khác là món quà quý của nghề. Vì ai dám rủ anh em mình đến nơi mình chưa yên bụng? Xin ghi nhớ tấm lòng của cả nhà 🤝"
+    },
+    {
+      "id": "VS119",
+      "category": "doi-thuong",
+      "text": "Quê đang vào mùa, đường làng rơm vàng phủ kín, mùi thóc mới thơm nức. Ai xa nhà đọc đến đây chắc lại nhớ. Rảnh thì thu xếp về một chuyến, cha mẹ đâu trẻ mãi."
+    },
+    {
+      "id": "VS120",
+      "category": "tiet-kiem",
+      "text": "Dành dụm là cách mình gửi quà cho chính mình của vài năm sau. Người nhận chắc chắn sẽ cảm động, vì biết ngày ấy bạn đã vất vả ra sao mà vẫn nghĩ cho họ 🎁"
+    },
+    {
+      "id": "VS121",
+      "category": "tiet-kiem",
+      "text": "Nhà nông bán lứa lợn, người buôn xong chuyến hàng, anh thợ lĩnh công trình. Tiền về một cục dễ thấy mình rủng rỉnh. Cất phần chắc chắn trước rồi ăn mừng, các bác nhé."
+    },
+    {
+      "id": "VS122",
+      "category": "doi-thuong",
+      "text": "Hỏng cái xe giữa trưa, được người lạ dừng lại đẩy giúp, lòng mát hơn cả ly nước đá. Đời vẫn nhiều người tốt lắm. Mình gặp dịp cũng chìa tay ra một cái nhé."
+    },
+    {
+      "id": "VS123",
+      "category": "vui-ve",
+      "text": "Ước gì cân nặng tăng chậm như số dư, còn số dư tăng nhanh như cân nặng. Vũ trụ chắc nghe nhầm thứ tự rồi. Ai quen bộ phận chăm sóc khách hàng của vũ trụ không ạ?"
+    },
+    {
+      "id": "VS124",
+      "category": "gia-vang",
+      "text": "Xem bảng giá buổi sáng như xem dự báo thời tiết: biết để tính đường đi nước bước, chứ không phải để lo cả ngày. Nắm thông tin rồi, mình lại chuyên tâm làm việc thôi ạ."
+    },
+    {
+      "id": "VS125",
+      "category": "tinh-cam",
+      "text": "Sai thì nhận, thiếu thì bù, chưa biết thì hỏi lại cho chắc rồi mới trả lời. Làm lâu năm càng phải giữ nếp ấy, kẻo ỷ quen mà xuề xoà với người tin mình."
+    },
+    {
+      "id": "VS126",
+      "category": "tiet-kiem",
+      "text": "Không biết bắt đầu từ đâu thì thử trò này: cứ gặp một tờ mệnh giá nhất định trong ví là bỏ riêng ra. Vừa làm vừa vui, lâu lâu đếm lại cũng được một xấp ra trò 💵"
+    },
+    {
+      "id": "VS127",
+      "category": "doi-thuong",
+      "text": "Sinh nhật người lớn thường lặng lẽ, có khi chính chủ cũng quên. Nhà có ai tháng này thêm tuổi, nấu bát mì thêm quả trứng là đủ ấm. Đừng để người hay lo cho cả nhà bị quên 🎂"
+    },
+    {
+      "id": "VS128",
+      "category": "vui-ve",
+      "text": "Lập bảng chi tiêu rất công phu, kẻ ô, tô màu, dán hình dễ thương. Đẹp đến mức không nỡ ghi vào. Thế là tiền vẫn đi, còn bảng thì vẫn trinh nguyên 📒"
+    },
+    {
+      "id": "VS129",
+      "category": "gia-vang",
+      "text": "Người lớn tuổi hay tin vàng vì đã qua nhiều thời khó, hiểu cảm giác trong tay còn chút của là thế nào. Con cháu nghe kể chuyện ấy, chắc sẽ bớt thắc mắc sao bà cất kỹ thế."
+    },
+    {
+      "id": "VS130",
+      "category": "tinh-cam",
+      "text": "Bác hỏi một câu đến lần thứ ba cũng được ạ. Chuyện tiền bạc cần thấu đáo, chẳng ai nên gật đầu cho qua. Giải thích đến khi khách hiểu là phần việc của người bán."
+    },
+    {
+      "id": "VS131",
+      "category": "tiet-kiem",
+      "text": "Người khéo thu vén không hẳn là người kiếm nhiều nhất. Họ chỉ biết rõ cái gì cần, cái gì thích, và cái gì chỉ muốn vì hàng xóm có. Phân biệt được ba thứ ấy là đỡ tốn lắm."
+    },
+    {
+      "id": "VS132",
+      "category": "doi-thuong",
+      "text": "Dọn lại bàn làm việc, pha cốc nước, hít một hơi thật sâu rồi làm tiếp. Bận đến mấy cũng nên có hai phút của riêng mình. Mắt mỏi thì nhìn ra cây xanh một lát ạ 🌿"
+    },
+    {
+      "id": "VS133",
+      "category": "tiet-kiem",
+      "text": "Đồ hỏng còn sửa được thì sửa, áo đứt cúc thì đơm lại. Chẳng có gì phải ngại, giữ gìn cũng là một cách để dành. Cả nhà có món đồ nào dùng mười mấy năm chưa?"
+    },
+    {
+      "id": "VS134",
+      "category": "vui-ve",
+      "text": "Ông nội bảo ngày xưa một đồng mua được cả rổ đồ. Cháu hỏi sao ông không mua nhiều để dành. Ông trầm ngâm: ngày ấy... cũng đâu có đồng nào. Cả nhà cười lăn."
+    },
+    {
+      "id": "VS135",
+      "category": "gia-vang",
+      "text": "Chọn nhẫn nhớ thử vào lúc tay không quá lạnh cũng không sưng vì nóng. Vừa khít dễ xoay là đẹp. Đeo cả đời cơ mà, mọi người cứ thong thả thử, đừng ngại mất thời gian 🖐️"
+    },
+    {
+      "id": "VS136",
+      "category": "tinh-cam",
+      "text": "Con nít theo mẹ vào tiệm, dí mũi vào tủ kính hỏi đủ thứ. Biết đâu hai chục năm nữa chính cháu quay lại chọn lễ vật cho mình. Nghĩ đến đó thấy thời gian thật đáng yêu 🧒"
+    },
+    {
+      "id": "VS137",
+      "category": "doi-thuong",
+      "text": "Con trẻ không nhớ mình từng mua món đồ chơi đắt thế nào, chúng nhớ tối nào bố đọc truyện, hôm nào mẹ dắt đi ăn kem. Thời gian bên nhau mới là thứ ở lại."
+    },
+    {
+      "id": "VS138",
+      "category": "tiet-kiem",
+      "text": "Một khoản tiền nằm yên là một người bạn ít nói. Ngày thường không thấy mặt, đến khi xe hỏng, con ốm, nhà dột thì lặng lẽ đứng ra đỡ cho mình. Nhớ chăm người bạn ấy nhé 🤝"
+    },
+    {
+      "id": "VS139",
+      "category": "doi-thuong",
+      "text": "Đi xa về, câu đầu tiên mẹ hỏi vẫn là “đói chưa”. Bao nhiêu năm, bao nhiêu chức vụ, về đến cổng nhà lại hoá đứa trẻ được dọn cơm. Sướng nhất là còn chỗ ấy 🍚"
+    },
+    {
+      "id": "VS140",
+      "category": "vui-ve",
+      "text": "Cứ cuối tháng là tôi bỗng yêu mì tôm tha thiết, thêm quả trứng nữa thì gọi là đại tiệc. Đầu tháng phụ bạc nó, cuối tháng lại quay về, mì vẫn bao dung 🍜"
+    },
+    {
+      "id": "VS141",
+      "category": "gia-vang",
+      "text": "Tích vàng từng phân hợp với người thu nhập vừa phải: có đến đâu góp đến đó, không phải gắng quá sức. Điều nên tránh là đi vay để theo giá, đêm nằm khó yên lắm."
+    },
+    {
+      "id": "VS142",
+      "category": "tinh-cam",
+      "text": "Qua bao mùa mưa nắng, điều còn lại không chỉ là những món đã bán, mà là những người vẫn chào nhau thân mật ngoài chợ. Cái nghĩa ấy tiệm xin nâng niu gìn giữ."
+    },
+    {
+      "id": "VS143",
+      "category": "tiet-kiem",
+      "text": "Cuối tuần rảnh rỗi, mọi người thử mở ví, gom hết hoá đơn cũ ra xem. Thế nào cũng có khoản khiến mình giật mình: “ơ, mua cái này bao giờ nhỉ?” Biết để lần sau bớt tay."
+    },
+    {
+      "id": "VS144",
+      "category": "doi-thuong",
+      "text": "Buổi tối mất điện, cả nhà kéo nhau ra sân hóng mát, kể chuyện ngày xưa. Trẻ con ban đầu kêu ca, sau nghe mê mải. Có khi lâu lâu “mất sóng” một lần cũng hay."
+    },
+    {
+      "id": "VS145",
+      "category": "vui-ve",
+      "text": "Bạn thân rủ đầu tư góp vốn nuôi một con mèo. Lợi nhuận dự kiến: lông khắp nhà và vài vết cào. Cổ tức là tiếng gừ gừ buổi tối. Nghĩ lại cũng không lỗ lắm 🐱"
+    },
+    {
+      "id": "VS146",
+      "category": "gia-vang",
+      "text": "Đồ trang sức hay đeo, lâu lâu các bác ngó lại móc khoá, ổ đá. Lỏng một chút không để ý, rơi lúc nào chẳng hay. Phòng trước vẫn hơn đi tìm khắp sân ạ 🔍"
+    },
+    {
+      "id": "VS147",
+      "category": "tinh-cam",
+      "text": "Người đem món kỷ vật đi đánh bóng thường dặn: “Nhẹ tay giúp cháu, của mẹ để lại.” Nghe vậy là biết mình đang cầm cả một trời thương nhớ, không dám vội vàng chút nào."
+    },
+    {
+      "id": "VS148",
+      "category": "tiet-kiem",
+      "text": "Tích luỹ giống đan áo len, từng mũi một nhìn chậm sốt cả ruột. Nhưng cứ đan đều, đến mùa lạnh đã có cái mà mặc. Chỉ sợ bỏ dở giữa chừng thôi ạ 🧶"
+    },
+    {
+      "id": "VS149",
+      "category": "doi-thuong",
+      "text": "Người làm vườn biết cây không lớn nhờ kéo ngọn. Nuôi con, gây nghề hay giữ một mối quan hệ cũng thế, chăm đúng cách rồi chờ. Sốt ruột quá dễ làm hỏng việc, các bác nhỉ."
+    },
+    {
+      "id": "VS150",
+      "category": "tiet-kiem",
+      "text": "Thỉnh thoảng tự thưởng một chút cũng phải. Làm lụng cả năm mà không dám ăn tô phở ngon thì tội thân lắm. Để dành có chừng, hưởng thụ có mức, thế mới đi đường dài được."
+    },
+    {
+      "id": "VS151",
+      "category": "vui-ve",
+      "text": "Thẻ thành viên quán nào cũng có, ví dày cộm trông rất ra dáng đại gia. Mở ra toàn phiếu tích điểm uống chín ly tặng một. Giàu hình thức cũng là giàu chứ bộ ☕"
+    },
+    {
+      "id": "VS152",
+      "category": "gia-vang",
+      "text": "Màu vàng trong nhà ngày vui lúc nào cũng rộn ràng: chữ hỷ, mâm quả, đôi kiềng cô dâu. Có lẽ vì thế người mình gửi vào đó lời chúc đủ đầy, bền lâu cho đôi trẻ 💛"
+    },
+    {
+      "id": "VS153",
+      "category": "tinh-cam",
+      "text": "Hôm nào đông quá, có bác phải đợi lâu, tiệm áy náy lắm. Xin được lượng thứ. Người trước hay người sau cũng cần làm cho kỹ, vội một chút dễ sinh nhầm lẫn ⏳"
+    },
+    {
+      "id": "VS154",
+      "category": "doi-thuong",
+      "text": "Thư giãn của người lớn đơn giản lắm: rửa xong chồng bát, tắm nước ấm, nằm duỗi chân mà không ai gọi. Được năm phút như thế là thấy đời còn ưu ái mình chán 🛁"
+    },
+    {
+      "id": "VS155",
+      "category": "tiet-kiem",
+      "text": "Đặt tên cho từng khoản tiền cũng hay: quỹ học cho bé, quỹ thuốc cho ông bà, quỹ đi chơi cả nhà. Tiền có tên rồi tự nhiên khó tiêu lẫn, các bác thử mà xem."
+    },
+    {
+      "id": "VS156",
+      "category": "vui-ve",
+      "text": "Tập nói “không” với chi tiêu linh tinh. Nói trước gương trôi chảy lắm. Ra ngoài nghe “mua một tặng một” là lưỡi líu lại thành “dạ có”. Cần khổ luyện thêm ạ."
+    },
+    {
+      "id": "VS157",
+      "category": "gia-vang",
+      "text": "Cần bán vàng gấp, quý vị cũng nên bình tĩnh mang theo giấy tờ, hỏi giá mua vào và xem cân trước mặt. Gấp mấy cũng dành vài phút kiểm tra, của mình mình quý."
+    },
+    {
+      "id": "VS158",
+      "category": "tinh-cam",
+      "text": "Khách lạ hay khách quen đều được nhìn cùng một bảng giá, cân trên cùng một chiếc cân, nghe cùng một lối nói rõ ràng. Công bằng là phép lịch sự tối thiểu của người buôn bán."
+    },
+    {
+      "id": "VS159",
+      "category": "doi-thuong",
+      "text": "Nhà chật thì người gần, nhà rộng nhớ đừng để lòng xa. Ở đâu cũng vậy, có tiếng hỏi han, có người chờ cửa thì mới gọi là tổ ấm chứ không chỉ là chỗ ngủ."
+    },
+    {
+      "id": "VS160",
+      "category": "tiet-kiem",
+      "text": "Người ta khoe xe mới, nhà mới, mình vẫn đang lặng lẽ góp từng chút. Không việc gì phải sốt ruột. Mỗi nhà một nhịp, miễn đêm nằm không nợ nần canh cánh là quý rồi 🙂"
+    },
+    {
+      "id": "VS161",
+      "category": "tiet-kiem",
+      "text": "Khi còn khỏe, làm ra được đồng nào nhớ chừa lại cho lúc trái gió trở trời. Câu này các cụ dặn suốt, hồi trẻ nghe thấy phiền, giờ lại đem dặn con mình y nguyên."
+    },
+    {
+      "id": "VS162",
+      "category": "doi-thuong",
+      "text": "Việc làm ăn lúc lên lúc xuống như con nước. Gặp đoạn khó, giữ sức khoẻ, giữ chữ tín, giữ hoà khí trong nhà. Còn ba thứ đó thì còn làm lại được, đừng vội nản lòng."
+    },
+    {
+      "id": "VS163",
+      "category": "vui-ve",
+      "text": "Buổi sáng tự nhủ hôm nay tiết kiệm, không ăn ngoài. Chiều đồng nghiệp rủ lẩu, mình bảo đi cho vui thôi chứ không ăn mấy. Ba đĩa thịt sau, niềm vui quả là trọn vẹn 🍲"
+    },
+    {
+      "id": "VS164",
+      "category": "gia-vang",
+      "text": "Bảng giá ghi đơn vị nào, mọi người nhớ để ý kẻo nhẩm lệch một số không là giật cả mình. Chưa rõ cứ hỏi, người bán giảng lại thêm lần nữa cũng chẳng mất gì 🔢"
+    },
+    {
+      "id": "VS165",
+      "category": "tinh-cam",
+      "text": "Tin nhau không có nghĩa là khỏi xem lại. Cả nhà cứ đọc phiếu, nhìn số cân ngay tại quầy. Khách kỹ tính giúp người bán cẩn thận hơn, đôi bên cùng nhẹ lòng 📝"
+    },
+    {
+      "id": "VS166",
+      "category": "tiet-kiem",
+      "text": "Cái khó nhất không phải tháng đầu tiên mà là tháng thứ bảy, thứ tám, khi hết hào hứng. Qua được đoạn ấy, để dành thành nếp như đánh răng mỗi sáng, chẳng cần ai nhắc nữa."
+    },
+    {
+      "id": "VS167",
+      "category": "doi-thuong",
+      "text": "Chiều nay ai đón con nhớ đi cẩn thận, cổng trường đông lắm. Trên đường về hỏi cháu hôm nay chơi với ai, đừng chỉ hỏi được mấy điểm. Câu trả lời sẽ thú vị hơn nhiều 🎒"
+    },
+    {
+      "id": "VS168",
+      "category": "vui-ve",
+      "text": "Đếm tiền lẻ trong ống cùng lũ trẻ, đứa đếm ba lần ra ba kết quả. Thuê kiểm toán kiểu này chỉ tốn kẹo, mà tiếng cười thì lãi to. Các bác thử cuối tuần xem 🍬"
+    },
+    {
+      "id": "VS169",
+      "category": "gia-vang",
+      "text": "Món vàng đầu tiên tự mua bằng tiền lương thường bé thôi, một chiếc nhẫn mảnh chẳng hạn. Thế mà đeo vào thấy mình lớn hẳn. Bạn còn nhớ món đầu tiên của mình không? 🌟"
+    },
+    {
+      "id": "VS170",
+      "category": "tinh-cam",
+      "text": "Xin gửi lời chúc bình an đến những vị khách đã lâu chưa gặp. Người chuyển nhà, người đi làm xa, người bận cháu bận con. Dịp nào ngang qua, ghé chào nhau một tiếng nhé."
+    },
+    {
+      "id": "VS171",
+      "category": "tiet-kiem",
+      "text": "Ví mỏng không đáng ngại bằng thói quen mỏng. Tiền ít mà biết giữ vẫn có ngày đầy đặn, tiền nhiều vung tay thì mấy chốc cũng vơi. Cả nhà ngẫm thử xem có đúng không ạ?"
+    },
+    {
+      "id": "VS172",
+      "category": "doi-thuong",
+      "text": "Có bạn già thỉnh thoảng ghé uống chén nước, nói dăm câu không đầu không cuối là một cái may. Lâu chưa gặp ai, quý vị nhắn một tin đi, kẻo cứ hẹn mãi “hôm nào”."
+    },
+    {
+      "id": "VS173",
+      "category": "tiet-kiem",
+      "text": "Rủ cả nhà chơi trò “một ngày không tiêu gì ngoài thứ thiết yếu” xem sao. Tối đến nấu nốt rau trong tủ, ngồi nói chuyện với nhau. Vừa đỡ tốn, vừa được một buổi tối ấm cúng 🍲"
+    },
+    {
+      "id": "VS174",
+      "category": "vui-ve",
+      "text": "Tôi không hoang phí, tôi chỉ giúp dòng tiền được lưu thông cho đỡ tù túng. Nói thế nghe rất có trách nhiệm xã hội, chỉ có cái ví là không chịu hiểu 😌"
+    },
+    {
+      "id": "VS175",
+      "category": "gia-vang",
+      "text": "Đừng đeo quá nhiều trang sức khi đi đường vắng hay chỗ chen lấn. Đẹp cũng cần đúng nơi đúng lúc. Về đến nhà an toàn, món đồ còn nguyên, đó mới là vui trọn ạ."
+    },
+    {
+      "id": "VS176",
+      "category": "tinh-cam",
+      "text": "Lời mời của người làm nghề thật lòng lắm: cứ đến hỏi, chưa mua chẳng phải ngại. Hiểu rõ rồi mọi người tự quyết, chúng tôi chỉ mong là chỗ để bà con yên tâm hỏi han."
+    },
+    {
+      "id": "VS177",
+      "category": "doi-thuong",
+      "text": "Cuối ngày rồi, việc chưa xong để mai, bực dọc để ngoài cửa. Mang về nhà khuôn mặt dễ chịu cũng là một món quà. Chúc mọi người buổi tối yên ấm, ăn ngon ngủ kỹ 🌙"
+    },
+    {
+      "id": "VS178",
+      "category": "tiet-kiem",
+      "text": "Góp được một món kha khá rồi, mọi người đừng vội đem khoe. Của để dành hợp với sự kín đáo. Cất cẩn thận, ghi nhớ giấy tờ, lòng vui âm thầm vậy mà bền."
+    },
+    {
+      "id": "VS179",
+      "category": "doi-thuong",
+      "text": "Cái áo mẹ đan hồi nhỏ, chiếc đồng hồ của ông, lá thư ố vàng trong ngăn kéo. Đồ cũ chẳng đáng bao nhiêu mà đổi mới chẳng ai chịu. Nhà bạn đang giữ kỷ vật gì?"
+    },
+    {
+      "id": "VS180",
+      "category": "vui-ve",
+      "text": "Muốn biết nhà ai giữ tiền, cứ rủ đi nhậu là biết. Người trả lời ngay là tự do tài chính, người bảo “để hỏi vợ đã” là... hạnh phúc gia đình. Đằng nào cũng quý 🍻"
+    },
+    {
+      "id": "VS181",
+      "category": "gia-vang",
+      "text": "Câu hay gặp là nên mua lúc nào. Chẳng ai biết chắc ngày mai giá ra sao đâu ạ. Nói thật lòng: dùng tiền nhàn rỗi, mua vừa sức, đừng đặt cả nhà vào một phán đoán."
+    },
+    {
+      "id": "VS182",
+      "category": "tinh-cam",
+      "text": "Tiếng lành đi chậm nhưng ở lại lâu. Không cần nói hay về mình, cứ làm cho đàng hoàng từng ngày, người ta khắc biết. Biển hiệu rồi cũng phai, cách cư xử thì còn được nhắc."
+    },
+    {
+      "id": "VS183",
+      "category": "tiet-kiem",
+      "text": "Hãy khen mình một câu nếu tháng này giữ được dù chỉ chút xíu. Giữa bao thứ phải chi, việc đó chẳng dễ dàng gì. Động viên đúng lúc thì tháng sau mới có hứng làm tiếp 👍"
+    },
+    {
+      "id": "VS184",
+      "category": "doi-thuong",
+      "text": "Lâu lâu vợ chồng gửi con một buổi, đèo nhau đi ăn bát bún, nói chuyện không ai chen ngang. Cưới bao năm rồi vẫn nên hẹn hò, chẳng tốn mấy mà vui cả tuần 🛵"
+    },
+    {
+      "id": "VS185",
+      "category": "vui-ve",
+      "text": "Lên chức mẹ xong, định vào hàng mua đồ cho mình, lúc ra cầm toàn bỉm, sữa, quần áo tí hon. Đồ của mẹ để kiếp sau mặc cũng được, con xinh là vui rồi 👶"
+    },
+    {
+      "id": "VS186",
+      "category": "gia-vang",
+      "text": "Vàng ép vỉ gọn gàng, dễ cất, mang theo thông tin trọng lượng và hàm lượng. Các bác nhớ giữ vỉ nguyên vẹn, đừng tò mò bóc ra ngắm, lúc giao dịch lại sẽ tiện hơn."
+    },
+    {
+      "id": "VS187",
+      "category": "tinh-cam",
+      "text": "Lúc đóng cửa, nhẩm lại xem hôm nay có ai ra về chưa vui không. Thói quen ấy giúp người bán tự sửa mình. Được quý vị thương đến giờ, sao dám làm qua loa ạ 🌙"
+    },
+    {
+      "id": "VS188",
+      "category": "tiet-kiem",
+      "text": "Làm nghề tự do, hôm đông khách hôm vắng teo, càng nên có khoản dự phòng. Ngày được thì cất thêm, ngày ế lấy ra xoay, lòng đỡ chao đảo theo từng buổi chợ."
+    },
+    {
+      "id": "VS189",
+      "category": "doi-thuong",
+      "text": "Ngoài đường nắng gắt, gặp bác bảo vệ, cô lao công, chú thợ xây thì mời nhau ngụm nước nếu tiện. Một cử chỉ nhỏ xíu, người nhận nhớ lâu, người cho cũng thấy lòng nhẹ."
+    },
+    {
+      "id": "VS190",
+      "category": "tiet-kiem",
+      "text": "Góp tiền cho đám cưới, cho căn bếp mới hay cho chuyến về quê đều đáng quý như nhau. Chẳng có ước mơ nào bé cả. Nhà mình đang góp cho điều gì, kể nghe với ạ?"
+    },
+    {
+      "id": "VS191",
+      "category": "vui-ve",
+      "text": "Sếp bảo cố gắng rồi sẽ được đền đáp. Tôi cố gắng rất nhiều, được đền đáp bằng việc mới. Thôi thì coi như tích đức, biết đâu mai tăng lương thật, cứ hy vọng ạ 😇"
+    },
+    {
+      "id": "VS192",
+      "category": "gia-vang",
+      "text": "Hồi trước các cụ cắn thử để đoán vàng, xem phim thấy vui thế thôi. Bây giờ mọi người đừng làm vậy, hỏng đồ mà đau răng. Muốn biết tuổi vàng cứ để máy đo lo 😁"
+    },
+    {
+      "id": "VS193",
+      "category": "tinh-cam",
+      "text": "Mừng nhất là khi nghe báo tin vui: con trai cưới vợ, nhà mới xây xong, cháu đầu lòng tròn tháng. Được chia sẻ những điều ấy, tiệm thấy mình như người trong xóm 🎉"
+    },
+    {
+      "id": "VS194",
+      "category": "doi-thuong",
+      "text": "Sắp sang tháng mới, việc còn dở thì thu xếp, lời xin lỗi còn nợ thì nói, người cần thăm thì ghé. Gọn gàng được trong lòng rồi bước tiếp cũng thanh thản hơn."
+    },
+    {
+      "id": "VS195",
+      "category": "tiet-kiem",
+      "text": "Một mẹo nhỏ: tiền định cất thì đừng để chung chỗ với tiền tiêu. Xa tay một chút, mất công lấy một chút, tự nhiên mình bớt “mượn tạm”. Mượn của mình thường hay quên trả lắm 😆"
+    },
+    {
+      "id": "VS196",
+      "category": "vui-ve",
+      "text": "Hỏi bí quyết giữ tiền của cụ ông hàng xóm, cụ ghé tai: “Đưa hết cho bà ấy, rồi quên đi.” Đơn giản, hiệu quả, lại êm cửa êm nhà. Các bác thấy cao kiến không?"
+    },
+    {
+      "id": "VS197",
+      "category": "gia-vang",
+      "text": "Giữ vàng nhiều năm, thỉnh thoảng nhớ kiểm lại số món, đối chiếu giấy tờ, dặn người tin cậy trong nhà biết nơi cất. Việc nhỏ mà tránh được bao phen hốt hoảng về sau."
+    },
+    {
+      "id": "VS198",
+      "category": "tinh-cam",
+      "text": "Biết ơn cả nhà đã đi cùng nhau qua những ngày giá êm lẫn lúc bảng số đổi liên hồi. Mong sợi dây thân tình này bền như món đồ được giữ gìn cẩn thận 💛"
+    },
+    {
+      "id": "VS199",
+      "category": "doi-thuong",
+      "text": "Hôm nay của quý vị thế nào ạ? Vui thì kể cho cả nhà vui lây, mệt thì than một câu cho nhẹ. Phần bình luận để trống đấy, coi như cái ghế kê sẵn trước hiên."
+    },
+    {
+      "id": "VS200",
+      "category": "tiet-kiem",
+      "text": "Đến một ngày mở tủ ra, thấy những gì chắt chiu bấy lâu đã đủ làm được việc lớn, cảm giác ấy sướng lắm. Không phải vì nhiều tiền, mà vì mình đã không bỏ cuộc."
     }
   ]
 }
