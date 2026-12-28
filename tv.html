@@ -277,6 +277,7 @@ footer span{display:inline-block;padding-left:100vw;line-height:6.6vh;font-size:
   loadChart();
   refresh();
   setInterval(refresh, REFRESH_MS);
+  setInterval(loadChart, 60 * 60 * 1000); // nạp lại biểu đồ mỗi 60 phút
   window.addEventListener("resize", fit);
   window.addEventListener("online", function () { refresh(); loadChart(); });
   window.addEventListener("offline", function () { setStatus(false, "● MẤT KẾT NỐI"); });
